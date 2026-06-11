@@ -43,7 +43,11 @@ const rehypeObsidianCallouts: Plugin<[], Root> = () => {
       if (remaining) {
         firstText.value = remaining;
       } else {
-        node.children = node.children.filter(c => c !== firstP);
+        // Remove only the matched text node, not the whole paragraph
+        firstP.children = firstP.children.filter(c => c !== firstText);
+        if (firstP.children.length === 0) {
+          node.children = node.children.filter(c => c !== firstP);
+        }
       }
 
       const iconEl: Element = {

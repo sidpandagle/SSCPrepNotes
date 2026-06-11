@@ -127,6 +127,12 @@ mark.term {
   font-size: 14px;
 }
 
+/* ── Dark mode prose overrides ──────────────────── */
+.dark .prose h2 { color: #f3f4f6; border-bottom-color: #374151; }
+.dark .prose p  { color: #d1d5db; }
+.dark .prose li { color: #d1d5db; }
+.dark .figure-caption strong { color: #e5e7eb; }
+
 /* ── Dark mode callout overrides ────────────────── */
 .dark .callout-body { color: #d1d5db; }
 .dark .callout-note     { border-color: #1e40af; background: #0f172a; }
