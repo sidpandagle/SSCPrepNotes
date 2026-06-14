@@ -1,0 +1,41 @@
+{
+  "title": "Gravitation",
+  "num": "01",
+  "subject": "Science",
+  "grade": "10",
+  "emoji": "🌍",
+  "topics": ["Circular Motion", "Kepler's Laws", "Gravitation", "Free Fall", "Escape Velocity"],
+  "blocks": [
+    { "type": "heading", "level": 2, "text": "📌 Introduction" },
+    { "type": "paragraph", "text": "**Gravitation** is the force of attraction between any two objects in the universe. The greater the mass, the stronger the pull." },
+    { "type": "callout", "variant": "important", "title": "Universal Law", "body": "Every object attracts every other object with a force proportional to the product of their masses and *inversely proportional* to the square of the distance between them." },
+    { "type": "heading", "level": 2, "text": "⚖️ Newton's Law of Gravitation" },
+    { "type": "scientist", "name": "Isaac Newton", "years": "1643–1727", "emoji": "🍎", "body": "Formulated the universal law of gravitation in 1687. He showed that the same force governing falling objects on Earth also keeps the Moon in orbit." },
+    { "type": "formula", "label": "Newton's Law of Gravitation", "latex": "F = \\frac{G\\,m_1\\,m_2}{r^2}" },
+    { "type": "table", "caption": "Important constants", "headers": ["Quantity", "Symbol", "Value"], "rows": [["Gravitational constant", "G", "6.674 × 10⁻¹¹ N m² kg⁻²"], ["Acceleration due to gravity (Earth)", "g", "9.8 m s⁻²"]] },
+    { "type": "ad_slot" },
+    { "type": "heading", "level": 2, "text": "🔬 Solved Example" },
+    {
+      "type": "solved_example",
+      "title": "Example 1",
+      "question": "Two objects of mass $m_1 = 5\\,\\text{kg}$ and $m_2 = 10\\,\\text{kg}$ are separated by $r = 2\\,\\text{m}$. Find the gravitational force.",
+      "given": [
+        { "key": "m₁", "value": "5 kg" },
+        { "key": "m₂", "value": "10 kg" },
+        { "key": "r",  "value": "2 m" },
+        { "key": "G",  "value": "6.674 × 10⁻¹¹ N m² kg⁻²" }
+      ],
+      "steps": [
+        { "label": "Write formula",    "content": "$F = G\\,m_1\\,m_2 / r^2$" },
+        { "label": "Substitute",       "content": "$F = (6.674 \\times 10^{-11} \\times 5 \\times 10) / 4$" },
+        { "label": "Calculate",        "content": "$F = 8.34 \\times 10^{-10}\\,\\text{N}$" }
+      ],
+      "answer": "8.34 × 10⁻¹⁰ N"
+    },
+    { "type": "heading", "level": 2, "text": "📝 Practice Exercises" },
+    { "type": "exercise", "num": "Q1", "question": "State Newton's universal law of gravitation." },
+    { "type": "exercise", "num": "Q2", "question": "What happens to the gravitational force if the distance between two objects is *doubled*?" },
+    { "type": "callout", "variant": "tip", "title": "Exam Tip", "body": "Always write the unit of G as **N m² kg⁻²** in your answers." },
+    { "type": "figure", "num": "1.1", "caption": "Earth's gravitational field", "prompt": "Diagram showing Earth at centre with concentric dashed circles representing field lines and arrows pointing inward, a satellite in circular orbit at the outermost ring, labelled with r and F" }
+  ]
+}
