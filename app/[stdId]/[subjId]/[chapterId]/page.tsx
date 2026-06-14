@@ -1,11 +1,10 @@
 import { notFound } from 'next/navigation';
 import { CURRICULUM, getAllChapters, getChapter } from '@/lib/curriculum';
-import { renderMarkdown } from '@/lib/markdown';
-import { ChapterContent } from '@/components/ChapterContent';
+import { readChapterContent } from '@/lib/read-content';
+import { BlockRenderer } from '@/components/BlockRenderer';
 import { Sidebar } from '@/components/Sidebar';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { SearchBar } from '@/components/SearchBar';
-import { AdSlot } from '@/components/AdSlot';
 
 interface PageProps {
   params: { stdId: string; subjId: string; chapterId: string };
@@ -27,7 +26,7 @@ export default async function ChapterPage({ params }: PageProps) {
   const ch = getChapter(stdId, subjId, chapterId);
   if (!ch || !ch.contentFile) notFound();
 
-  const html = await renderMarkdown(ch.contentFile);
+  const content = await readChapterContent(ch.contentFile);
 
   return (
     <div className="h-screen overflow-hidden flex flex-col">
@@ -38,7 +37,7 @@ export default async function ChapterPage({ params }: PageProps) {
             {stdId.replace('std', 'Std ')} / {subjId.toUpperCase()}
           </span>
           <h1 className="text-sm font-semibold text-gray-900 dark:text-gray-100 truncate leading-tight">
-            {ch.title}
+            {content.title}
           </h1>
         </div>
         <SearchBar />
@@ -54,13 +53,26 @@ export default async function ChapterPage({ params }: PageProps) {
           currentChapterId={chapterId}
         />
         <main className="flex-1 overflow-y-auto py-10">
-          <div className="flex justify-center gap-8 px-9">
-            <div className="w-full max-w-[720px] min-w-0">
-              <ChapterContent html={html} />
+          <div className="px-9 max-w-[720px] mx-auto">
+            {/* Hero */}
+            <div className="bg-gradient-to-br from-indigo-600 to-indigo-900 text-white rounded-xl px-10 py-9 mb-9">
+              <div className="text-xs font-bold uppercase tracking-widest opacity-80 mb-1">
+                Chapter {content.num} · {content.subject} — Grade {content.grade}
+              </div>
+              <h1 className="text-3xl font-extrabold mb-4">
+                {content.emoji} {content.title}
+              </h1>
+              <div className="flex flex-wrap gap-2 mt-3">
+                {content.topics.map(t => (
+                  <span key={t} className="bg-white/15 border border-white/30 rounded-full px-3 py-0.5 text-xs">
+                    {t}
+                  </span>
+                ))}
+              </div>
             </div>
-            <aside className="hidden xl:flex flex-col items-start pt-1 no-print flex-shrink-0">
-              <AdSlot size="rectangle" className="sticky top-8" />
-            </aside>
+
+            {/* Content blocks */}
+            <BlockRenderer blocks={content.blocks} />
           </div>
         </main>
       </div>
