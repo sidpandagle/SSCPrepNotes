@@ -36,7 +36,7 @@ export default function LibraryPage() {
                   <ul className="divide-y divide-gray-100 dark:divide-gray-800">
                     {subj.chapters.map(ch => (
                       <li key={ch.id}>
-                        {ch.mdFile ? (
+                        {ch.contentFile ? (
                           <Link
                             href={`/${std.id}/${subj.id}/${ch.id}`}
                             className="flex items-center px-5 py-3 hover:bg-blue-50 dark:hover:bg-blue-950 transition-colors group"

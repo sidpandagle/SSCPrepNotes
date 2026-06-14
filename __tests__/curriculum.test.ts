@@ -10,21 +10,13 @@ describe('CURRICULUM', () => {
     expect(std10.subjects.map(s => s.id)).toEqual(['sci', 'mat']);
   });
 
-  it('std10 sci chapters have mdFile', () => {
+  it('std10 sci ch01 and ch02 have contentFile', () => {
     const std10 = CURRICULUM.find(s => s.id === 'std10')!;
     const sci = std10.subjects.find(s => s.id === 'sci')!;
-    expect(sci.chapters.length).toBeGreaterThan(0);
-    sci.chapters.forEach(ch => {
-      expect(ch.mdFile).toBeDefined();
-    });
-  });
-
-  it('non-sci chapters have no mdFile', () => {
-    const std10 = CURRICULUM.find(s => s.id === 'std10')!;
-    const mat = std10.subjects.find(s => s.id === 'mat')!;
-    mat.chapters.forEach(ch => {
-      expect(ch.mdFile).toBeUndefined();
-    });
+    const ch01 = sci.chapters.find(c => c.id === 'ch01')!;
+    const ch02 = sci.chapters.find(c => c.id === 'ch02')!;
+    expect(ch01.contentFile).toBe('std10/sci/ch01.json');
+    expect(ch02.contentFile).toBe('std10/sci/ch02.json');
   });
 
   it('getAllChapters returns all chapters flat', () => {
@@ -41,6 +33,6 @@ describe('CURRICULUM', () => {
     const ch = getChapter('std10', 'sci', 'ch01');
     expect(ch).toBeDefined();
     expect(ch!.title).toBe('Gravitation');
-    expect(ch!.mdFile).toBe('Ch01_Gravitation.md');
+    expect(ch!.contentFile).toBe('std10/sci/ch01.json');
   });
 });

@@ -40,7 +40,7 @@ export function Sidebar({ curriculum, stdId, subjId, currentChapterId }: Sidebar
                 const isActive = ch.id === currentChapterId && subj.id === subjId;
                 return (
                   <li key={ch.id}>
-                    {ch.mdFile ? (
+                    {ch.contentFile ? (
                       <Link
                         href={`/${stdId}/${subj.id}/${ch.id}`}
                         onClick={() => setOpen(false)}

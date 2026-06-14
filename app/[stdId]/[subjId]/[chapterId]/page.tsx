@@ -13,7 +13,7 @@ interface PageProps {
 
 export async function generateStaticParams() {
   return getAllChapters()
-    .filter(ch => ch.mdFile)
+    .filter(ch => ch.contentFile)
     .map(ch => ({ stdId: ch.stdId, subjId: ch.subjId, chapterId: ch.id }));
 }
 
@@ -25,9 +25,9 @@ export async function generateMetadata({ params }: PageProps) {
 export default async function ChapterPage({ params }: PageProps) {
   const { stdId, subjId, chapterId } = params;
   const ch = getChapter(stdId, subjId, chapterId);
-  if (!ch || !ch.mdFile) notFound();
+  if (!ch || !ch.contentFile) notFound();
 
-  const html = await renderMarkdown(ch.mdFile);
+  const html = await renderMarkdown(ch.contentFile);
 
   return (
     <div className="h-screen overflow-hidden flex flex-col">

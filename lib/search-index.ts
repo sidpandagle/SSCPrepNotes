@@ -22,8 +22,8 @@ export async function generateSearchIndex(
   for (const std of CURRICULUM) {
     for (const subj of std.subjects) {
       for (const ch of subj.chapters) {
-        if (!ch.mdFile) continue;
-        const html = await renderMarkdown(ch.mdFile, markdownDir);
+        if (!ch.contentFile) continue;
+        const html = await renderMarkdown(ch.contentFile, markdownDir);
         entries.push({
           id: `${std.id}-${subj.id}-${ch.id}`,
           stdId: std.id,
