@@ -1,0 +1,12 @@
+{
+  "title": "Periodic Classification of Elements",
+  "num": "02",
+  "subject": "Science",
+  "grade": "10",
+  "emoji": "⚗️",
+  "topics": ["Döbereiner's Triads", "Newlands' Octaves", "Mendeleev's Table", "Modern Periodic Table"],
+  "blocks": [
+    { "type": "heading", "level": 2, "text": "📌 Coming Soon" },
+    { "type": "callout", "variant": "info", "title": "Content In Progress", "body": "This chapter is being prepared. Check back soon!" }
+  ]
+}
