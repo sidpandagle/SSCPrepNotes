@@ -1,0 +1,10 @@
+{
+  "title": "Test Chapter",
+  "num": "01",
+  "subject": "Science",
+  "grade": "10",
+  "topics": ["Topic A"],
+  "blocks": [
+    { "type": "paragraph", "text": "Hello world" }
+  ]
+}
