@@ -7,7 +7,7 @@ import { ThemeProvider } from '@/components/ThemeProvider';
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const metadata: Metadata = {
-  title: 'SSCPrepNotes',
+  title: 'PrepNotes',
   description: 'SSC exam preparation notes for Std 10 and Std 12',
 };
 

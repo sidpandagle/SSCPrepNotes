@@ -1,0 +1,242 @@
+{
+  "title": "Effects of Electric Current",
+  "num": "04",
+  "subject": "Science",
+  "grade": "10",
+  "emoji": "⚡",
+  "topics": ["Joule's Law of Heating", "Electrical Power and Energy", "Magnetic Effect of Current", "Fleming's Left & Right Hand Rules", "Electric Motor and Generator", "Electromagnetic Induction"],
+  "blocks": [
+    { "type": "callout", "variant": "info", "title": "Chapter Overview", "body": "- Energy transfer in an electric circuit\n- Heating effects of electric current\n- Magnetic effects of electric current" },
+    { "type": "callout", "variant": "question", "title": "Can You Recall?", "body": "1. How do we decide that a given material is a good conductor of electricity or an insulator?\n2. Iron is a conductor of electricity, but when we pick up a piece of iron resting on the ground, why don't we get an electric shock?" },
+    { "type": "paragraph", "text": "We have learnt in earlier standards about static electricity — negatively charged particles transfer between objects causing positive and negative charging. In previous standard we also studied electric current." },
+    { "type": "paragraph", "text": "In this chapter, we will study electric current flowing through a conducting wire, through a resistor, electromagnetic induction, electric motor, and electric generator." },
+
+    { "type": "heading", "level": 2, "text": "⚡ Energy Transfer in an Electric Circuit" },
+    { "type": "callout", "variant": "example", "title": "Try This — Energy Transfer", "body": "**Materials:** Connecting wires, electric cells, electrical resistance, voltmeter, ammeter, plug key.\n\n**Procedure:** Connect the circuit (Fig. 4.2). Measure current (I) and potential difference (V_AB) between ends A and B of the resistance.\n\n- Point A (connected to + electrode) is at higher potential than point B (connected to − electrode).\n- If charge Q flows from A to B, work done = $V_{AB} \\cdot Q$.\n- Energy source: the cell. The cell gives energy through charge Q to the resistance.\n\n**Result:** The energy delivered to the resistor is converted into **heat energy** — the temperature of the resistor increases." },
+    { "type": "figure", "num": "4.2", "caption": "Electric circuit with voltmeter, ammeter, resistance R.", "prompt": "Draw a circuit diagram with a cell, plug key, resistor R, an ammeter in series, and a voltmeter connected across the resistor between points A and B, with arrows showing current direction." },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power!", "body": "If the resistor in the circuit is replaced by a motor, into which form will the energy given by the cell be transformed?" },
+    { "type": "paragraph", "text": "If current I flows continuously in time t, the heat produced in the resistor is:" },
+    { "type": "formula", "label": "Heat produced (charge × potential difference)", "latex": "H = V_{AB} \\cdot Q = V_{AB} \\cdot I \\cdot t" },
+    { "type": "paragraph", "text": "Since $V_{AB} = I \\cdot R$:" },
+    { "type": "formula", "label": "Heat produced (derivation step)", "latex": "H = I \\cdot R \\cdot I \\cdot t = I^2 R t \\quad \\cdots (5)" },
+    { "type": "callout", "variant": "important", "title": "Joule's Law of Heating", "body": "$$\\boxed{H = I^2 R t}$$\n**H = I²Rt is called Joule's Law of Heating.**\nWhere H = heat produced (J), I = current (A), R = resistance (Ω), t = time (s)." },
+
+    { "type": "heading", "level": 2, "text": "🔋 Unit of Electrical Power" },
+    { "type": "callout", "variant": "important", "title": "Electrical Power", "body": "$$\\boxed{P = V \\cdot I}$$\nThe unit of electrical power is **1 Watt (W)** = 1 J/s." },
+    { "type": "callout", "variant": "question", "title": "Think About It", "body": "How can we write mechanical power in a manner similar to electrical power?" },
+    { "type": "callout", "variant": "tip", "title": "Remember", "body": "1 W is a very small unit. In practice, **1 kW** (1000 W) is used.\n\n$$1 \\text{kWh} = 1 \\text{kW} \\times 1 \\text{hr} = 1000 \\text{W} \\times 3600 \\text{s} = 3.6 \\times 10^6 \\text{J}$$\n\n**1 kWh (kilowatt-hour)** is the commercial unit of electrical energy, also called **1 unit**." },
+
+    { "type": "heading", "level": 2, "text": "🌡️ Heating Effect of Electric Current" },
+    { "type": "callout", "variant": "important", "title": "Heating Effect", "body": "**When a resistor is connected in an electrical circuit, heat is produced in it due to the current. This is known as the heating effect of current.**" },
+    { "type": "paragraph", "text": "Equipment using heating effect: water boilers, electric cookers, electric bulbs, electric heaters, electric irons, toasters." },
+    { "type": "table", "headers": ["Equipment", "Heating Element", "Note"], "rows": [
+      ["Electric heater/cooker", "Nichrome alloy coil", "High resistivity"],
+      ["Electric bulb", "Tungsten wire (solenoid type)", "Heated to ~3400°C, emits light"]
+    ] },
+    { "type": "figure", "num": "4.3", "caption": "Coiled coil and solenoid-type coil for electric bulb and cooker.", "prompt": "Draw two diagrams side by side: (1) a tightly wound coiled-coil tungsten filament inside a bulb with electrical contacts, and (2) a nichrome solenoid-type heating coil mounted on a ceramic/insulating base inside a cooker element." },
+
+    { "type": "heading", "level": 3, "text": "⚡ Short Circuit and Fuse" },
+    { "type": "paragraph", "text": "The home electrical connection has **live**, **neutral**, and **earth** wires. The live and neutral wires have a potential difference of **220 V**." },
+    { "type": "paragraph", "text": "If the plastic coating on the live and neutral wires fails, the two wires contact each other → a **large current** flows → heat generated → risk of fire." },
+    { "type": "paragraph", "text": "**Fuse wire:** As a precaution, a fuse wire is included in the circuit. When excess current flows, the fuse wire melts and breaks the circuit — preventing mishaps." },
+    { "type": "callout", "variant": "info", "title": "Do You Know?", "body": "These days **miniature circuit breakers (MCBs)** are used in homes. When current suddenly increases, the MCB switch opens and stops current. Different types of MCBs are in use; for the entire house, the conventional fuse wire is still used." },
+    { "type": "callout", "variant": "tip", "title": "Find Out", "body": "Check the monthly electricity bill from your electricity distribution company. The bill specifies usage in **'Units'**. When 1 kWh of electrical energy is used, it is called **1 unit** of energy." },
+    { "type": "paragraph", "text": "**Overloading:** In summer evenings, heavy use of lights, fans, ACs causes excessive current from the transformer → transformer fuse melts → supply shuts down." },
+
+    { "type": "heading", "level": 2, "text": "🔬 Solved Examples" },
+    { "type": "solved_example", "title": "Solved Example 1 — More Heat from Cut Wire?", "question": "6 m nichrome wire, R = 22 Ω, V = 220 V. Compare heat from full wire vs. wire cut to half length.", "given": [
+      { "key": "Length", "value": "6 m" },
+      { "key": "R", "value": "22 Ω" },
+      { "key": "V", "value": "220 V" }
+    ], "steps": [
+      { "label": "Part A — Full wire", "content": "$P_A = \\frac{V^2}{R} = \\frac{220^2}{22} = \\frac{48400}{22} = 2200 \\text{W}$" },
+      { "label": "Part B — Half-length wire (R halved → R = 11 Ω)", "content": "$P_B = \\frac{V^2}{R/2} = \\frac{220^2}{11} = \\frac{48400}{11} = 4400 \\text{W}$" }
+    ], "answer": "More heat (4400 W) is obtained after cutting the wire into half, because resistance halves and power doubles at the same voltage." },
+
+    { "type": "solved_example", "title": "Solved Example 2 — Potential Difference from Heat Rate", "question": "R = 9 Ω, heat produced = 400 J per second (i.e., P = 400 W). Find the potential difference.", "given": [
+      { "key": "R", "value": "9 Ω" },
+      { "key": "P", "value": "400 W" }
+    ], "steps": [
+      { "label": "Step 1: Find current using $P = I^2 R$", "content": "$400 = I^2 \\times 9 \\implies I^2 = \\frac{400}{9} \\implies I = \\frac{20}{3} \\approx 6.67 \\text{A}$" },
+      { "label": "Step 2: Find potential difference", "content": "$V = I \\times R = \\frac{20}{3} \\times 9 = 60 \\text{V}$" }
+    ], "answer": "Potential difference = 60 V" },
+
+    { "type": "solved_example", "title": "Solved Example 3 — Current and Resistance for Electric Iron", "question": "V = 220 V; P₁ = 1100 W (high temperature); P₂ = 330 W (low temperature). Find current and resistance for each setting.", "given": [
+      { "key": "V", "value": "220 V" },
+      { "key": "P₁", "value": "1100 W" },
+      { "key": "P₂", "value": "330 W" }
+    ], "steps": [
+      { "label": "(i) High temperature setting — current", "content": "$I_1 = \\frac{P_1}{V} = \\frac{1100}{220} = 5 \\text{A}$" },
+      { "label": "(ii) High temperature setting — resistance", "content": "$R_1 = \\frac{V}{I_1} = \\frac{220}{5} = 44 \\text{Ω}$" },
+      { "label": "(iii) Low temperature setting — current", "content": "$I_2 = \\frac{P_2}{V} = \\frac{330}{220} = 1.5 \\text{A}$" },
+      { "label": "(iv) Low temperature setting — resistance", "content": "$R_2 = \\frac{V}{I_2} = \\frac{220}{1.5} \\approx 146.7 \\text{Ω}$" }
+    ], "answer": "High setting: I = 5 A, R = 44 Ω | Low setting: I = 1.5 A, R ≈ 146.7 Ω" },
+
+    { "type": "solved_example", "title": "Solved Example 4 — Power and Units Consumed by Bulb", "question": "A bulb operates at V = 220 V, I = 0.45 A for 10 hours. Find its power and energy consumed.", "given": [
+      { "key": "V", "value": "220 V" },
+      { "key": "I", "value": "0.45 A" },
+      { "key": "t", "value": "10 hours" }
+    ], "steps": [
+      { "label": "Step 1: Power", "content": "$P = V \\times I = 220 \\times 0.45 = 99 \\text{W}$" },
+      { "label": "Step 2: Energy in 10 hours", "content": "$E = P \\times t = 99 \\text{W} \\times 10 \\text{h} = 990 \\text{Wh} = 0.99 \\text{kWh}$" }
+    ], "answer": "The bulb is of 99 W power. In 10 hours it consumes 0.99 kWh (≈ 1 unit)." },
+
+    { "type": "heading", "level": 2, "text": "🧲 Magnetic Effect of Electric Current" },
+    { "type": "callout", "variant": "example", "title": "Try This — Current and Magnetic Needle", "body": "Connect a thick straight copper wire between A and B. Place a magnetic needle adjacent to it. Observe:\n- **Key open:** Needle points in its original direction (North).\n- **Key closed:** Needle deflects.\n- **Current reversed:** Needle deflects in opposite direction.\n\n**Conclusion:** A magnetic effect is observed due to current in the wire — electricity and magnetism are related!" },
+    { "type": "figure", "num": "4.5", "caption": "Magnetic needle deflection near a current-carrying wire.", "prompt": "Draw a straight copper wire connected via a plug key to a battery, with a magnetic compass needle placed below/beside the wire, showing the needle's original North-pointing position and its deflected position when current flows." },
+    { "type": "callout", "variant": "info", "title": "Introduction to Scientist — Hans Christian Oersted (1777–1851)", "body": "Oersted observed in **1820** that when a current passes through a metal wire, the magnetic needle near the wire turns through a certain angle. He established the relation between electricity and magnetism. In his honour, the unit of intensity of the magnetic field is termed **Oersted**." },
+    { "type": "callout", "variant": "example", "title": "Try This — Magnetic Field Pattern Around a Conductor", "body": "Pass a thick copper wire through a cardboard. When a large current (~1 A) flows, the magnetic needle at different points on the cardboard points in different directions. Alternatively, sprinkle iron filings — they arrange in **circular patterns** around the wire." },
+    { "type": "figure", "num": "4.6", "caption": "Magnetic field produced around a straight current-carrying conductor.", "prompt": "Draw a vertical wire passing through a horizontal cardboard sheet with iron filings arranged in concentric circles around the wire, and small compass needles at different points showing tangential alignment to the circles." },
+    { "type": "callout", "variant": "important", "title": "Magnetic Field Around a Straight Conductor", "body": "**A magnetic field is produced around a straight current-carrying conductor.**\n- If current is unchanged, the magnetic field **decreases with distance** from the wire.\n- Magnetic lines of force are **concentric circles** — bigger and more spread out further away.\n- If current increases, the **intensity of the magnetic field increases**." },
+
+    { "type": "heading", "level": 2, "text": "🧲 Right Hand Thumb Rule" },
+    { "type": "callout", "variant": "important", "title": "Right Hand Thumb Rule", "body": "**Imagine holding the conductor in your right hand with the thumb pointing in the direction of current. The curled fingers point in the direction of the magnetic lines of force.**" },
+    { "type": "figure", "num": "4.7", "caption": "Right hand thumb rule illustration.", "prompt": "Draw a right hand gripping a straight conductor, with the thumb pointing along the wire in the direction of current flow and curled fingers showing the circular direction of the magnetic field lines around the wire." },
+    { "type": "callout", "variant": "tip", "title": "Find Out", "body": "The right hand thumb rule is also called **Maxwell's Cork-Screw Rule**. Find out what the cork-screw rule is." },
+
+    { "type": "heading", "level": 2, "text": "🧲 Magnetic Field Produced by Current Through a Circular Loop" },
+    { "type": "paragraph", "text": "When a straight wire is bent into a loop, magnetic lines of force are produced at each point on the loop. As we go toward the centre of the loop, the concentric circles become so big that their arc appears as a straight line." },
+    { "type": "figure", "num": "4.8", "caption": "Magnetic field produced by current through a loop of conducting wire.", "prompt": "Draw a circular loop of wire carrying current, with concentric circular magnetic field lines around the wire at various points on the loop, and straight parallel field lines passing through the centre of the loop, all in the same direction (use the right hand thumb rule for direction)." },
+    { "type": "paragraph", "text": "Using the right hand thumb rule: every point on the loop contributes magnetic lines of force at the centre of the loop — **all in the same direction**." },
+    { "type": "paragraph", "text": "If there are **n turns** in the loop, the magnetic field produced is **n times** that produced by a single loop." },
+
+    { "type": "heading", "level": 2, "text": "🧲 Magnetic Field Due to a Current in a Solenoid" },
+    { "type": "callout", "variant": "important", "title": "Solenoid", "body": "**A solenoid is a copper wire with resistive coating wound in a chain of loops (like a spring).**" },
+    { "type": "figure", "num": "4.9", "caption": "Magnetic lines of force of a solenoid.", "prompt": "Draw a solenoid (cylindrical coil of wire) carrying current, with magnetic field lines shown emerging from one end (North pole), curving around the outside, and entering the other end (South pole), with parallel field lines drawn inside the solenoid indicating uniform field." },
+    { "type": "paragraph", "text": "When current passes through a solenoid:\n- The magnetic field pattern is very similar to a **bar magnet**.\n- One open end acts as **North pole**, the other as **South pole**.\n- Magnetic lines of force **inside the solenoid are parallel** to each other.\n- The **magnetic field inside a solenoid is uniform** (constant intensity throughout)." },
+
+    { "type": "heading", "level": 2, "text": "⚡ Force Acting on Current-Carrying Conductor in a Magnetic Field" },
+    { "type": "callout", "variant": "example", "title": "Try This — Force on Wire in Magnetic Field", "body": "Fix a flexible copper wire passing through the poles of a horseshoe magnet.\n\n- **No current:** Wire stays straight (position A).\n- **Current flows top to bottom:** Wire bends to position C.\n- **Current reversed (bottom to top):** Wire bends to position B.\n\nThe direction of force is **perpendicular to both the magnetic field and the direction of current**." },
+    { "type": "figure", "num": "4.10", "caption": "Force on a current-carrying conductor in a magnetic field; schematic diagram showing positions A, B, C.", "prompt": "Draw a horseshoe magnet with a flexible vertical copper wire passing between its poles. Show three positions of the wire: A (straight, no current), B (bent to one side when current reversed), and C (bent to the other side with current flowing top to bottom), with arrows indicating current direction and magnetic field direction (N to S)." },
+    { "type": "callout", "variant": "important", "title": "Force on Current-Carrying Conductor", "body": "**A force is exerted on a current-carrying conductor placed in a magnetic field. The direction of this force depends on both the direction of current and the direction of the magnetic field.**\n\nThe force is **maximum** when the direction of current is **perpendicular** to the magnetic field." },
+
+    { "type": "heading", "level": 2, "text": "🧲 Fleming's Left Hand Rule" },
+    { "type": "callout", "variant": "important", "title": "Fleming's Left Hand Rule", "body": "**Stretch the left hand so that the thumb, index finger, and middle finger are mutually perpendicular:**\n- **Index finger** → direction of the **magnetic field**\n- **Middle finger** → direction of the **current**\n- **Thumb** → direction of the **force** on the conductor" },
+    { "type": "figure", "num": "4.11", "caption": "Fleming's left hand rule.", "prompt": "Draw a left hand with the thumb, index finger, and middle finger stretched mutually perpendicular to each other, labeling the index finger as 'Magnetic Field (B)', the middle finger as 'Current (I)', and the thumb as 'Force (F)'." },
+    { "type": "callout", "variant": "example", "title": "Try This", "body": "Determine the direction of the force on the wire in the experiment above using Fleming's left hand rule, and verify your finding." },
+
+    { "type": "heading", "level": 2, "text": "💡 Electric Motor" },
+    { "type": "callout", "variant": "important", "title": "Electric Motor", "body": "**A device that converts electrical energy into mechanical energy is called an electric motor.**" },
+    { "type": "paragraph", "text": "Applications: fans, refrigerators, mixers, washing machines, computers, pumps." },
+
+    { "type": "heading", "level": 3, "text": "Construction and Working" },
+    { "type": "paragraph", "text": "A rectangular copper wire loop is placed between the N and S poles of a horseshoe magnet. Branches **AB** and **CD** are perpendicular to the magnetic field. The two ends of the loop connect to two halves (X and Y) of a **split ring** (commutator) on the axle. Stationary **carbon brushes E and F** contact the outer surfaces of X and Y." },
+    { "type": "figure", "num": "4.13", "caption": "Electric motor: principle and working.", "prompt": "Draw a rectangular wire loop ABCD placed between the N and S poles of a horseshoe magnet, with branches AB and CD perpendicular to the field. Show the loop's ends connected to a split-ring commutator (halves labeled X and Y) on a central axle, with stationary carbon brushes E and F touching X and Y respectively, and a battery connected to the brushes." },
+    { "type": "paragraph", "text": "**Working:**\n1. Current flows in branch AB (A to B). Fleming's left hand rule → force on AB is **downward**.\n2. Current in CD is opposite → force on CD is **upward**.\n3. Loop and axle rotate **anticlockwise**.\n4. After half rotation, X contacts brush F and Y contacts brush E → current direction in loop reverses → current flows D→C→B→A.\n5. Force on DC: **downward**; force on BA: **upward** → loop **continues rotating anticlockwise**." },
+    { "type": "paragraph", "text": "The split ring (commutator) reverses current after each half rotation, maintaining continuous rotation in one direction." },
+
+    { "type": "heading", "level": 2, "text": "🧲 Electromagnetic Induction" },
+    { "type": "paragraph", "text": "Faraday's research (1831): **An electric current can be produced in a conductor with the help of a moving magnet.**" },
+
+    { "type": "heading", "level": 3, "text": "⚖️ Galvanometer" },
+    { "type": "callout", "variant": "info", "title": "Galvanometer", "body": "A sensitive device working on the same principle as an electric motor. A coil between pole pieces of a magnet is connected to a pointer. When current flows, the coil rotates proportional to the current. The pointer deflects **on both sides of zero** depending on direction of current.\n\nVoltmeter and Ammeter also work on the same principle." },
+    { "type": "figure", "num": "4.14", "caption": "Galvanometer.", "prompt": "Draw a galvanometer schematic: a coil mounted between the poles of a permanent magnet, connected to a pointer/needle over a scale marked with zero in the centre and deflections to both left and right of zero." },
+    { "type": "callout", "variant": "example", "title": "Try This — Faraday's Electromagnetic Induction (Fig 4.15)", "body": "Keep a bar magnet below a copper wire connected to a galvanometer. Move the wire from A to B → galvanometer pointer **deflects**.\n\nMove the magnet (wire fixed) → pointer still deflects.\n\n**Conclusion:** Relative motion between wire and magnet produces current." },
+    { "type": "callout", "variant": "example", "title": "Try This — Induction with Solenoid (Fig 4.16a)", "body": "- Open the plug key (current in solenoid = 0): pointer deflects to one side, then returns to zero.\n- Close the plug key (current in solenoid resumes): pointer deflects to other side, then returns to zero.\n- Move the current-carrying solenoid relative to the coil: current is still produced in the coil.\n- **Faster displacement of solenoid → larger galvanometer deflection.**" },
+    { "type": "callout", "variant": "important", "title": "Faraday's Law of Electromagnetic Induction", "body": "**Whenever the number of magnetic lines of force (magnetic flux) passing through a coil changes, a current is induced in the coil. This is known as Faraday's Law of Induction.**\n\nThe current produced is called the **induced current**." },
+
+    { "type": "heading", "level": 2, "text": "🧲 Fleming's Right Hand Rule" },
+    { "type": "paragraph", "text": "The induced current in a conductor is maximum when the conductor moves **perpendicular** to the magnetic field." },
+    { "type": "callout", "variant": "important", "title": "Fleming's Right Hand Rule", "body": "**Stretch the thumb, index finger, and middle finger of the right hand so they are mutually perpendicular:**\n- **Thumb** → direction of **motion of the conductor**\n- **Index finger** → direction of the **magnetic field**\n- **Middle finger** → direction of the **induced current**" },
+    { "type": "figure", "num": "4.17", "caption": "Fleming's right hand rule.", "prompt": "Draw a right hand with the thumb, index finger, and middle finger stretched mutually perpendicular to each other, labeling the thumb as 'Motion of conductor', the index finger as 'Magnetic Field (B)', and the middle finger as 'Induced Current (I)'." },
+    { "type": "scientist", "name": "Michael Faraday", "years": "1791–1867", "emoji": "🔬", "body": "Michael Faraday was a self-taught experimental scientist. As a teenager he worked in a bookbinding shop, where reading books sparked his interest in science. Sir Humphrey Davy appointed him as a laboratory assistant at the Royal Institution, London. There he discovered the **laws of electromagnetic induction** and the **laws of electrolysis**. Several universities offered honorary degrees, but Faraday refused all such honours." },
+
+    { "type": "heading", "level": 2, "text": "⚡ Alternating Current (AC) and Direct Current (DC)" },
+    { "type": "callout", "variant": "important", "title": "Key Definitions", "body": "**Direct Current (DC)** — current flowing in one direction only. It can increase, be stable, or reduce, but is **not oscillatory**.\n\n**Alternating Current (AC)** — current that changes in both magnitude and direction after equal intervals of time. It is oscillatory (sinusoidal), shown by the symbol **~**." },
+    { "type": "table", "headers": ["Feature", "DC", "AC"], "rows": [
+      ["Direction", "One direction only", "Reverses periodically"],
+      ["Oscillation", "Non-oscillatory", "Oscillatory (sinusoidal)"],
+      ["Example", "Battery/cell", "Home supply"],
+      ["Symbol", "—", "~"]
+    ] },
+    { "type": "figure", "num": "4.18-4.19", "caption": "Graphical comparison of AC and DC.", "prompt": "Draw two graphs of current vs time side by side: one showing DC as a flat horizontal line at a constant positive value, and another showing AC as a sinusoidal wave oscillating between positive and negative values, crossing zero periodically." },
+    { "type": "callout", "variant": "tip", "title": "India's AC Supply", "body": "In India, power stations generate AC with a frequency of **50 Hz** (50 cycles per second — one cycle changes in 1/50 second). AC is used for long-distance transmission because it results in **minimum power loss**. Home supply is **AC at 220 V**." },
+
+    { "type": "heading", "level": 2, "text": "💡 Electric Generator" },
+    { "type": "paragraph", "text": "Mechanical energy is used to rotate a current-carrying coil in a magnetic field to produce large electric current — this is the principle of the electric generator." },
+
+    { "type": "heading", "level": 3, "text": "AC Generator" },
+    { "type": "paragraph", "text": "**Construction:** Copper wire coil ABCD placed between two magnetic pole pieces. Two ends of the coil connect to conducting rings R₁ and R₂ via stationary **carbon brushes B₁ and B₂**, which connect to a galvanometer. The axle is rotated by an external machine." },
+    { "type": "figure", "num": "4.20", "caption": "Electric generator.", "prompt": "Draw a rectangular coil ABCD placed between N and S poles of a magnet, mounted on a rotating axle. Show the two ends of the coil connected to separate conducting slip rings R1 and R2, each in contact with stationary carbon brushes B1 and B2, which connect via wires to a galvanometer." },
+    { "type": "paragraph", "text": "**Working:**\n1. Axle rotated → branch AB goes up, CD goes down (coil rotates clockwise).\n2. By Fleming's right hand rule → current in AB: A→B; in CD: C→D.\n3. In external circuit: current flows from B₂ to B₁ through galvanometer.\n4. After **half rotation**, AB takes CD's position and vice versa → induced current reverses: D→C→B→A.\n5. In external circuit, current flows from B₁ to B₂.\n6. This reversal repeats → **alternating current (AC) is produced** → this is an **AC generator**." },
+
+    { "type": "heading", "level": 3, "text": "DC Generator" },
+    { "type": "paragraph", "text": "To make a DC generator, replace the two conducting rings with a **split ring** (as in an electric motor). The branch going upward is always in contact with one brush; downward branch always with the other → current flows in **one direction** in the external circuit → **DC generator**." },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power!", "body": "Draw the diagram of a DC generator. Explain how DC current is obtained." },
+
+    { "type": "heading", "level": 2, "text": "⚖️ Exercise" },
+    { "type": "exercise", "num": "Q1a", "question": "Tell the odd one out and give a proper explanation: Fuse wire, bad conductor, rubber gloves, generator." },
+    { "type": "exercise", "num": "Q1b", "question": "Tell the odd one out and give a proper explanation: Voltmeter, Ammeter, galvanometer, thermometer." },
+    { "type": "exercise", "num": "Q1c", "question": "Tell the odd one out and give a proper explanation: Loud speaker, microphone, electric motor, magnet." },
+    { "type": "exercise", "num": "Q2a", "question": "Explain the construction and working of an electric motor. Draw a neat labelled diagram." },
+    { "type": "exercise", "num": "Q2b", "question": "Explain the construction and working of an electric generator (AC). Draw a neat labelled diagram." },
+    { "type": "exercise", "num": "Q3", "question": "Electromagnetic induction means —\na. Charging of an electric conductor.\nb. Production of magnetic field due to current flowing through a coil.\nc. Generation of a current in a coil due to relative motion between the coil and the magnet.\nd. Motion of the coil around the axle in an electric motor." },
+    { "type": "exercise", "num": "Q4", "question": "Explain the difference between an AC generator and a DC generator." },
+    { "type": "exercise", "num": "Q5", "question": "Which device is used to produce electricity? Describe with a neat diagram." },
+    { "type": "exercise", "num": "Q6", "question": "How does the short circuit form? What is its effect?" },
+    { "type": "exercise", "num": "Q7a", "question": "Give a scientific reason: Tungsten metal is used to make a solenoid-type coil in an electric bulb." },
+    { "type": "exercise", "num": "Q7b", "question": "Give a scientific reason: In electric equipment producing heat (iron, heater, boiler, toaster), an alloy such as Nichrome is used, not pure metals." },
+    { "type": "exercise", "num": "Q7c", "question": "Give a scientific reason: For electric power transmission, copper or aluminium wire is used." },
+    { "type": "exercise", "num": "Q7d", "question": "Give a scientific reason: In practice, the unit kWh is used for measuring electrical energy, rather than joule." },
+    { "type": "exercise", "num": "Q8", "question": "Which statement correctly describes the magnetic field near a long, straight current-carrying conductor?\na. Magnetic lines of force are in a plane perpendicular to the conductor in the form of straight lines.\nb. Magnetic lines of force are parallel to the conductor on all sides.\nc. Magnetic lines of force are perpendicular to the conductor going radially outward.\nd. **Magnetic lines of force are concentric circles with the wire as the centre, in a plane perpendicular to the conductor.** ✓" },
+    { "type": "exercise", "num": "Q9", "question": "What is a solenoid? Compare the magnetic field produced by a solenoid with the magnetic field of a bar magnet. Draw neat figures and name various components." },
+    { "type": "exercise", "num": "Q10", "question": "Name the following diagrams and explain the concept behind them." },
+    { "type": "figure", "num": "10", "caption": "Diagrams a, b, c to be identified.", "prompt": "Draw three labeled diagrams (a, b, c) representing concepts from this chapter — e.g., right hand thumb rule, solenoid magnetic field, and Fleming's left hand rule — for students to identify and explain." },
+    { "type": "exercise", "num": "Q11", "question": "Identify the figures and explain their use." },
+    { "type": "figure", "num": "11", "caption": "Figures a, b to be identified.", "prompt": "Draw two labeled diagrams (a, b) representing devices from this chapter — e.g., a galvanometer and an electric motor — for students to identify and explain their use." },
+
+    { "type": "heading", "level": 3, "text": "12. Solve the Following Examples" },
+    { "type": "solved_example", "title": "Solved Example 12a", "question": "Power = 100 W, current = 3 A. Find the resistance.", "given": [
+      { "key": "P", "value": "100 W" },
+      { "key": "I", "value": "3 A" }
+    ], "steps": [
+      { "label": "Apply $P = I^2 R$", "content": "$P = I^2 R \\implies R = \\frac{P}{I^2} = \\frac{100}{9} \\approx 11 \\text{Ω}$" }
+    ], "answer": "R ≈ 11 Ω" },
+
+    { "type": "solved_example", "title": "Solved Example 12b", "question": "Two bulbs — 100 W and 60 W, both on 220 V, connected in parallel. Find the total current drawn.", "given": [
+      { "key": "P₁", "value": "100 W" },
+      { "key": "P₂", "value": "60 W" },
+      { "key": "V", "value": "220 V" }
+    ], "steps": [
+      { "label": "Find current through each bulb", "content": "$I_1 = \\frac{P_1}{V} = \\frac{100}{220} \\approx 0.45 \\text{A}; \\quad I_2 = \\frac{P_2}{V} = \\frac{60}{220} \\approx 0.27 \\text{A}$" },
+      { "label": "Find total current", "content": "$I_{\\text{total}} = 0.45 + 0.27 = 0.72 \\text{A}$" }
+    ], "answer": "0.72 A" },
+
+    { "type": "solved_example", "title": "Solved Example 12c", "question": "A 500 W TV is used for 30 minutes and a 600 W heater is used for 20 minutes. Which consumes more electrical energy?", "given": [
+      { "key": "P_TV", "value": "500 W, 30 min" },
+      { "key": "P_heater", "value": "600 W, 20 min" }
+    ], "steps": [
+      { "label": "Energy consumed by TV", "content": "$E_{\\text{TV}} = 500 \\times \\frac{30}{60} = 250 \\text{Wh}$" },
+      { "label": "Energy consumed by heater", "content": "$E_{\\text{heater}} = 600 \\times \\frac{20}{60} = 200 \\text{Wh}$" }
+    ], "answer": "The TV Set consumes more electrical energy (250 Wh vs 200 Wh)." },
+
+    { "type": "solved_example", "title": "Solved Example 12d", "question": "An electric iron of power 1100 W is used for 2 hours/day in April (30 days). The rate is Rs 5 per unit. Find the cost.", "given": [
+      { "key": "P", "value": "1100 W" },
+      { "key": "Usage", "value": "2 h/day, 30 days" },
+      { "key": "Rate", "value": "Rs 5 per unit" }
+    ], "steps": [
+      { "label": "Calculate total energy consumed", "content": "$E = 1100 \\text{W} \\times 2 \\text{h} \\times 30 = 66000 \\text{Wh} = 66 \\text{kWh}$" },
+      { "label": "Calculate cost", "content": "$\\text{Cost} = 66 \\times 5 = \\text{Rs } 330$" }
+    ], "answer": "Rs 330" },
+
+    { "type": "paragraph", "text": "**Project:** Under guidance of your teacher, make a 'free-energy generator'." },
+
+    { "type": "callout", "variant": "summary", "title": "Quick Reference — Key Formulas", "body": "" },
+    { "type": "table", "headers": ["Formula", "Description"], "rows": [
+      ["H = I²Rt", "Joule's Law of Heating — heat produced in a resistor"],
+      ["P = V · I", "Electrical power"],
+      ["P = I²R", "Power in terms of current and resistance"],
+      ["P = V²/R", "Power in terms of voltage and resistance"],
+      ["1 kWh = 3.6 × 10⁶ J", "Commercial unit of electrical energy"],
+      ["Right Hand Thumb Rule", "Thumb → current direction; fingers → magnetic field direction"],
+      ["Fleming's Left Hand Rule", "Index → B field; Middle → Current; Thumb → Force (motor)"],
+      ["Fleming's Right Hand Rule", "Thumb → Motion; Index → B field; Middle → Induced current (generator)"],
+      ["AC frequency (India)", "50 Hz"],
+      ["Home supply voltage (India)", "220 V AC"],
+      ["Magnetic field in solenoid", "Uniform; similar to bar magnet"],
+      ["Electric Motor", "Electrical energy → Mechanical energy"],
+      ["AC Generator", "Mechanical energy → AC electrical energy"],
+      ["DC Generator", "Mechanical energy → DC electrical energy (uses split ring)"]
+    ] }
+  ]
+}

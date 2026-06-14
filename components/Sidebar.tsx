@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import type { Standard } from '@/lib/curriculum';
 
@@ -20,8 +21,11 @@ export function Sidebar({ curriculum, stdId, subjId, currentChapterId }: Sidebar
     <nav className="w-64 flex-shrink-0 overflow-y-auto flex flex-col border-r border-gray-100 dark:border-gray-800">
       {/* Sidebar header */}
       <div className="px-5 py-4 border-b border-gray-100 dark:border-gray-800">
-        <Link href="/" className="text-sm font-bold text-gray-900 dark:text-gray-100 tracking-tight">
-          SSCPrepNotes
+        <Link href="/" className="flex items-center gap-2">
+          <Image src="/icon.svg" alt="" width={24} height={24} className="rounded-md" />
+          <span className="text-sm font-bold text-gray-900 dark:text-gray-100 tracking-tight">
+            PrepNotes
+          </span>
         </Link>
         <p className="mt-0.5 text-xs text-gray-400 dark:text-gray-500">
           {std?.label}

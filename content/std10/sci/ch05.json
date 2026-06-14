@@ -1,0 +1,203 @@
+{
+  "title": "Heat",
+  "num": "05",
+  "subject": "Science",
+  "grade": "10",
+  "emoji": "🔥",
+  "topics": ["Latent Heat", "Regelation", "Anomalous Behaviour of Water", "Dew Point and Humidity", "Specific Heat Capacity", "Calorimetry"],
+  "blocks": [
+    { "type": "callout", "variant": "info", "title": "Chapter Overview", "body": "- Latent heat\n- Regelation\n- Anomalous behaviour of water\n- Dew point and humidity\n- Specific heat capacity" },
+    { "type": "callout", "variant": "question", "title": "Can you recall?", "body": "1. What is the difference between heat and temperature?\n2. What are the different ways of heat transfer?" },
+    { "type": "paragraph", "text": "In the previous standard, we learnt about heat and different types of heat transfer. We also performed experiments related to expansion and contraction of solids, liquids and gases, and learnt how temperature is measured using a thermometer." },
+    { "type": "paragraph", "text": "Concepts like latent heat of phase transformation, anomalous behaviour of water, dew point, humidity, and specific heat capacity are related to phenomena experienced in day-to-day life." },
+
+    { "type": "heading", "level": 2, "text": "🔥 Latent Heat" },
+    { "type": "callout", "variant": "example", "title": "Try This — Heating Ice", "body": "**Materials:** Ice, glass beaker, thermometer, stand, burner.\n\n**Procedure:**\n1. Take a few pieces of ice in a glass beaker (as in Figure 5.1).\n2. Insert the bulb of a thermometer in ice and measure its temperature.\n3. Put the beaker on a stand and heat the ice using a burner.\n4. Record the temperature after every minute.\n5. As ice heats, it starts melting — stir the mixture of ice and water.\n6. Continue heating even after ice starts melting.\n7. Draw a graph of temperature versus time." },
+    { "type": "figure", "num": "5.1", "caption": "Experimental setup: thermometer in ice cubes on a stand with burner below", "prompt": "Draw a glass beaker containing ice cubes placed on a stand, with a thermometer bulb inserted into the ice and a burner positioned below the beaker, flame visible heating the beaker." },
+    { "type": "paragraph", "text": "You will observe that the temperature of the mixture remains **0°C** till the ice melts completely. If heating continues, the temperature rises and reaches **100°C**, at which point water starts converting into steam. The temperature remains constant at 100°C until all water converts into steam." },
+    { "type": "figure", "num": "5.2", "caption": "Temperature vs. Time graph showing flat regions at 0°C (melting) and 100°C (boiling)", "prompt": "Draw a graph with time on the x-axis and temperature on the y-axis. Show a line starting below 0°C rising to a flat horizontal segment at 0°C (labelled A to B), then rising diagonally to a flat horizontal segment at 100°C (labelled B to C), then continuing to rise." },
+    { "type": "paragraph", "text": "In the graph, **line AB** represents conversion of ice into water at constant temperature. The ice absorbs heat energy during this transition. The temperature remains constant during this transition. This constant temperature at which ice converts into water is called the **melting point** of ice." },
+    { "type": "callout", "variant": "important", "title": "Latent Heat of Fusion", "body": "During transition of solid phase to liquid, the object absorbs heat energy, but its temperature does not increase. This heat energy weakens the bonds between atoms/molecules in the solid. **The heat energy absorbed at constant temperature during transformation of solid into liquid is called the latent heat of fusion.**" },
+    { "type": "callout", "variant": "important", "title": "Specific Latent Heat of Fusion", "body": "The amount of heat energy absorbed at constant temperature by unit mass of a solid to convert into liquid phase is called the **specific latent heat of fusion**." },
+    { "type": "paragraph", "text": "Once all ice transforms into water, temperature rises from 0°C to 100°C (line BC in graph). At 100°C, heat is absorbed to break bonds between liquid molecules and convert to gas — but temperature does not change. The constant temperature at which liquid transforms to gas is called the **boiling point**." },
+    { "type": "callout", "variant": "important", "title": "Latent Heat of Vaporisation", "body": "The heat energy absorbed at constant temperature during transformation of liquid into gas is called the **latent heat of vaporisation**.\n\nThe amount of heat energy absorbed at constant temperature by unit mass of a liquid to convert into gaseous phase is called the **specific latent heat of vaporisation**." },
+    { "type": "paragraph", "text": "Different substances have different melting and boiling points. These values depend on atmospheric pressure." },
+
+    { "type": "heading", "level": 3, "text": "📊 Latent Heat Data Table" },
+    { "type": "table", "headers": ["Substance", "Melting Point (°C)", "Boiling Point (°C)", "Latent Heat of Fusion (kJ/kg)", "Latent Heat of Fusion (cal/g)", "Latent Heat of Vaporisation (kJ/kg)", "Latent Heat of Vaporisation (cal/g)"], "rows": [
+      ["Water/Ice", "0", "100", "333", "80", "2256", "540"],
+      ["Copper", "1083", "2562", "134", "49", "5060", "1212"],
+      ["Ethyl Alcohol", "−117", "78", "104", "26", "8540", "200"],
+      ["Gold", "1063", "2700", "144", "15.3", "1580", "392"],
+      ["Silver", "962", "2162", "88.2", "25", "2330", "564"],
+      ["Lead", "327.5", "1749", "26.2", "5.9", "859", "207"]
+    ] },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power!", "body": "1. Is the concept of latent heat applicable during transformation of gaseous phase to liquid phase and from liquid phase to solid phase?\n2. Where does the latent heat go during these transformations?" },
+
+    { "type": "heading", "level": 2, "text": "🧊 Regelation" },
+    { "type": "paragraph", "text": "You may have seen the preparation of an ice-ball — shredded ice is pressurised around the tip of a stick to form a ball. If two small pieces of ice are pressed against each other, they stick together. Why?" },
+    { "type": "callout", "variant": "example", "title": "Activity — Regelation", "body": "**Materials:** Small ice slab, thin wire, two identical weights.\n\n**Procedure:**\n1. Put a slab of ice on a stand (as in Figure 5.3).\n2. Hang two equal weights to the two ends of a metal wire and place the wire on the slab.\n\n**Observation:** The wire gradually penetrates the ice slab. After some time, it comes out of the lower surface — but the ice slab does not break." },
+    { "type": "figure", "num": "5.3", "caption": "Regelation setup: wire with weights cutting through an ice slab", "prompt": "Draw a block of ice resting on a stand, with a thin metal wire laid across the top of the ice block, weights hanging from each end of the wire over the edges of the stand, and the wire shown partway embedded into the ice." },
+    { "type": "callout", "variant": "important", "title": "Regelation", "body": "The phenomenon in which ice converts to liquid due to applied pressure and then re-converts to ice once the pressure is removed is called **regelation**. The melting point of ice becomes lower than 0°C due to pressure. At 0°C, ice gets converted into water under pressure. As soon as pressure is removed, the melting point is restored to 0°C and water converts back to ice." },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power!", "body": "1. In the above experiment, the wire moves through the ice slab but the slab does not break. Why?\n2. Is there any relationship between latent heat and regelation?\n3. As we go higher than sea level, the boiling point of water decreases. What would be the effect on the melting point of solid?" },
+    { "type": "callout", "variant": "question", "title": "Can you tell?", "body": "We feel that some objects are cold and some are hot. Is this feeling related in some way to our body temperature?" },
+
+    { "type": "heading", "level": 2, "text": "💧 Anomalous Behaviour of Water" },
+    { "type": "paragraph", "text": "In general, when a liquid is heated it expands, and when cooled it contracts. Water, however, shows exceptional behaviour." },
+    { "type": "callout", "variant": "important", "title": "Anomalous Behaviour of Water", "body": "If water is heated from 0°C to 4°C, it **contracts** instead of expanding. At 4°C its volume is **minimum**. If heated further, it expands. This behaviour of water between 0°C and 4°C is called the **anomalous behaviour of water**." },
+    { "type": "paragraph", "text": "If 1 kg of water is heated from 0°C and its volume plotted as a function of temperature, we get the graph in Figure 5.4. **At 4°C, the volume of water is minimum, meaning the density of water is maximum at 4°C.**" },
+    { "type": "figure", "num": "5.4", "caption": "Graph of volume vs. temperature for 1 kg of water, showing minimum volume at 4°C", "prompt": "Draw a graph with temperature (°C) on the x-axis from 0 to beyond 4, and volume on the y-axis. Show a curve decreasing from 0°C to a minimum point at 4°C, then increasing beyond 4°C, with the minimum point clearly marked." },
+
+    { "type": "heading", "level": 3, "text": "🔬 Study Using Hope's Apparatus" },
+    { "type": "paragraph", "text": "The anomalous behaviour of water can be studied with Hope's apparatus. A flat bowl is attached to a cylindrical container. Thermometers measure temperature T₂ (above the bowl) and T₁ (below the bowl). Water is filled in the container and a freezing mixture (ice + salt) is put in the bowl." },
+    { "type": "figure", "num": "5.5", "caption": "Hope's Apparatus: cylindrical container with attached bowl containing freezing mixture, thermometers T₁ (bottom) and T₂ (top)", "prompt": "Draw a tall cylindrical container filled with water, with a flat bowl wrapped around its middle containing a freezing mixture of ice and salt. Show a thermometer labelled T₁ inserted near the bottom of the cylinder and another thermometer labelled T₂ inserted near the top." },
+    { "type": "paragraph", "text": "**Observations:** Initially T₁ and T₂ are identical. As time passes:\n- T₁ decreases rapidly until it reaches 4°C, then remains stable.\n- T₂ decreases slowly to 4°C, then rapidly to 0°C.\n- T₂ reaches 0°C first; then T₁ slowly decreases to 0°C.\n- The intersection of the two curves shows the temperature of maximum density." },
+    { "type": "figure", "num": "5.6", "caption": "Time–Temperature Graph showing T₁ and T₂ curves intersecting at 4°C", "prompt": "Draw a graph with time on the x-axis and temperature on the y-axis. Plot two curves labelled T₁ and T₂ both starting at the same point, with T₁ dropping quickly to 4°C and levelling off, and T₂ dropping slowly to 4°C then rapidly to 0°C, with the two curves crossing at 4°C." },
+    { "type": "paragraph", "text": "**Explanation:**\n- Initially, water near the freezing bowl decreases in temperature → density increases → moves downward → T₁ falls rapidly.\n- This continues until water temperature = 4°C.\n- Below 4°C, volume increases, density decreases → water moves upward → T₂ falls rapidly to 0°C.\n- T₁ remains at 4°C for some time, then slowly decreases to 0°C." },
+    { "type": "figure", "num": "5.7", "caption": "Aquatic animals surviving under an ice layer in cold regions", "prompt": "Draw a cross-section of a frozen lake showing a layer of ice on top, water below with fish and aquatic plants swimming and growing, illustrating that water remains liquid and warmer near the bottom while the surface is frozen." },
+    { "type": "callout", "variant": "question", "title": "How will you explain the following using anomalous behaviour of water?", "body": "1. In regions with cold climate, aquatic plants and animals can survive even when atmospheric temperature goes below 0°C.\n2. In cold regions in winter, pipes for water supply break and rocks crack." },
+
+    { "type": "heading", "level": 2, "text": "🌡️ Dew Point and Humidity" },
+    { "type": "paragraph", "text": "About 71% of the Earth's surface is covered with water. Due to constant evaporation, water vapour is always present in the atmosphere." },
+    { "type": "callout", "variant": "important", "title": "Key Definitions", "body": "- **Humidity:** The moisture (water vapour) present in the atmosphere.\n- **Absolute humidity:** The mass of vapour present in a unit volume of air. Generally measured in kg/m³.\n- **Relative humidity:** The ratio of actual mass of vapour content in the air for a given volume and temperature to that required to make the air saturated with vapour at that temperature.\n- **Dew point:** The temperature at which unsaturated air becomes saturated with vapour upon cooling." },
+    { "type": "paragraph", "text": "For a given volume of air at a specific temperature, there is a limit on how much water vapour it can hold. When air contains maximum possible water vapour, it is **saturated**." },
+    { "type": "paragraph", "text": "- At **40°C**: air can hold 49 g of water vapour per kg of dry air.\n- At **20°C**: air can hold only 14.7 g of water vapour per kg of dry air." },
+    { "type": "formula", "label": "Relative Humidity", "latex": "\\% \\text{ Relative Humidity} = \\frac{\\text{actual mass of water vapour in given volume}}{\\text{mass of vapour needed to saturate that volume}} \\times 100" },
+    { "type": "paragraph", "text": "- Relative humidity at dew point = **100%**\n- Relative humidity **> 60%** → air feels humid\n- Relative humidity **< 60%** → air feels dry" },
+    { "type": "callout", "variant": "example", "title": "Try This — Dew Formation", "body": "1. Take a bottle of cold water out of a refrigerator and keep it outside for a while. Observe the outer surface of the bottle.\n2. Water droplets appear on the outer surface. Similarly, water droplets appear on leaves/grass or vehicle windows in early morning.\n\n**Explanation:** When air cools, it becomes saturated with water vapour. Excess water vapour converts into tiny droplets. The dew-point temperature is decided by the amount of vapour in the air." },
+    { "type": "callout", "variant": "info", "title": "Real-Life Application: Airplane Contrails", "body": "During winter, you may see a white trail at the back of a flying plane. The vapour released by the aircraft engine condenses and forms clouds. If surrounding air has high relative humidity, the white trail takes a long time to disappear." },
+
+    { "type": "heading", "level": 2, "text": "🌡️ Unit of Heat" },
+    { "type": "callout", "variant": "important", "title": "Units of Heat", "body": "- SI unit of heat: **Joule (J)**\n- CGS unit: **calorie (cal)**\n- **1 calorie:** amount of heat necessary to raise temperature of 1 g of water by 1°C from 14.5°C to 15.5°C\n- **1 kcal:** amount of heat necessary to raise temperature of 1 kg of water by 1°C from 14.5°C to 15.5°C\n- **1 kcal = 1000 cal**\n- **1 cal = 4.18 J**" },
+    { "type": "callout", "variant": "tip", "title": "Always Remember", "body": "If 1 kg of water is heated by 1°C in a temperature range **other than** 14.5°C–15.5°C, the amount of heat required will be slightly different. It is therefore essential to define a specific temperature range when defining the unit of heat." },
+    { "type": "scientist", "name": "James Prescott Joule", "years": "1818–1889", "emoji": "🌡️", "body": "He was the first person to show that kinetic energy of tiny particles of matter appears as heat energy, and that energy can be converted from one form to another. Conversion of heat energy to work gives the **first law of thermodynamics**. The unit of heat — the **Joule (J)** — is named after him." },
+
+    { "type": "heading", "level": 2, "text": "🔥 Specific Heat Capacity" },
+    { "type": "callout", "variant": "example", "title": "Try This — Comparing Specific Heats", "body": "**Materials:** Tray with thick wax layer, solid spheres of iron, lead, and copper of equal mass, burner/spirit lamp, large beaker.\n\n**Procedure:**\n1. Take three spheres of iron, copper, and lead of equal mass (Figure 5.8).\n2. Put all three spheres in boiling water for some time. All spheres reach 100°C.\n3. Immediately place them on the thick wax slab.\n4. Note the depth each sphere sinks into the wax.\n\n**Observation:** Iron sphere goes deepest; lead goes the least; copper goes to intermediate depth.\n\n**Conclusion:** For equal rise in temperature, the three spheres absorbed different amounts of heat. The property determining heat absorbed is different for each — this is **specific heat capacity**." },
+    { "type": "figure", "num": "5.8", "caption": "Three spheres (lead, copper, iron) sinking to different depths in wax", "prompt": "Draw a flat tray covered with a thick layer of wax, with three identical-sized spheres labelled lead, copper, and iron placed on top, each sunk into the wax to a different depth — iron deepest, copper intermediate, lead shallowest." },
+    { "type": "callout", "variant": "important", "title": "Specific Heat Capacity", "body": "**The amount of heat energy required to raise the temperature of a unit mass of an object by 1°C is called the specific heat capacity of that object.**\n\n- Symbol: **c**\n- SI unit: **J/(°C·kg)**\n- CGS unit: **cal/(g·°C)**" },
+
+    { "type": "heading", "level": 3, "text": "📊 Specific Heat Capacity of Some Substances" },
+    { "type": "table", "headers": ["S. No.", "Substance", "Specific Heat (cal/g°C)"], "rows": [
+      ["1", "Water", "1.000"],
+      ["2", "Paraffin", "0.540"],
+      ["3", "Kerosene", "0.520"],
+      ["4", "Aluminium", "0.215"],
+      ["5", "Iron", "0.110"],
+      ["6", "Copper", "0.095"],
+      ["7", "Silver", "0.056"],
+      ["8", "Mercury", "0.033"]
+    ], "caption": "Figure 5.9 — Specific heat capacity of common substances" },
+
+    { "type": "heading", "level": 3, "text": "Formula for Heat Exchange" },
+    { "type": "paragraph", "text": "If specific heat = c, mass = m, and temperature change = ΔT:" },
+    { "type": "formula", "label": "Heat absorbed or released", "latex": "Q = m \\times c \\times \\Delta T" },
+    { "type": "paragraph", "text": "Heat absorbed (temperature rise) or heat lost (temperature fall) both use the same formula." },
+
+    { "type": "heading", "level": 2, "text": "⚖️ Heat Exchange and Principle of Calorimetry" },
+    { "type": "paragraph", "text": "If heat is exchanged between a hot and cold object, the cold object gains energy (temperature rises) while the hot object loses energy (temperature falls). This continues until both reach the same temperature." },
+    { "type": "figure", "num": "5.10", "caption": "Hot and cold objects inside a heat-resistant box (calorimeter)", "prompt": "Draw an insulated calorimeter box containing a hot object and a cold object placed close together, with arrows showing heat flowing from the hot object to the cold object until both reach the same temperature." },
+    { "type": "callout", "variant": "important", "title": "Principle of Heat Exchange (Calorimetry)", "body": "**Heat energy lost by the hot object = Heat energy gained by the cold object.**\n*(Valid when the system is thermally isolated from the environment.)*" },
+
+    { "type": "heading", "level": 3, "text": "🔬 Measurement of Specific Heat — Mixing Method" },
+    { "type": "paragraph", "text": "A hot solid object is placed in water inside a calorimeter. Heat exchange continues until solid, water, and calorimeter reach the same temperature." },
+    { "type": "formula", "label": "Heat lost by solid = heat gained by water + calorimeter", "latex": "Q_{\\text{lost by solid}} = Q_{\\text{gained by water}} + Q_{\\text{gained by calorimeter}}" },
+    { "type": "formula", "label": "Heat lost by solid", "latex": "Q = m_{\\text{solid}} \\times c_{\\text{solid}} \\times \\Delta T_{\\text{solid}}" },
+    { "type": "formula", "label": "Heat gained by water", "latex": "Q_1 = m_{\\text{water}} \\times c_{\\text{water}} \\times \\Delta T_{\\text{water}}" },
+    { "type": "formula", "label": "Heat gained by calorimeter", "latex": "Q_2 = m_{\\text{cal}} \\times c_{\\text{cal}} \\times \\Delta T_{\\text{cal}}" },
+    { "type": "formula", "label": "Heat balance equation", "latex": "\\boxed{Q = Q_1 + Q_2}" },
+    { "type": "paragraph", "text": "Using known values of c for water and the calorimeter, the specific heat of the solid can be calculated." },
+    { "type": "callout", "variant": "tip", "title": "Use of ICT", "body": "Prepare a presentation using videos, pictures, audios, and graphs to explain concepts in this chapter. Collect material from the Internet and, under teacher guidance, arrange a class competition." },
+
+    { "type": "heading", "level": 2, "text": "🔬 Solved Examples" },
+    { "type": "solved_example", "title": "Solved Example 1 — Heat Required to Warm Water", "question": "Find the heat required to warm a given mass of water through a given temperature range.", "given": [
+      { "key": "m", "value": "5 kg" },
+      { "key": "c", "value": "1 kcal/kg°C (specific heat of water)" },
+      { "key": "ΔT", "value": "100 − 20 = 80°C" }
+    ], "steps": [
+      { "label": "Step 1: Apply the heat formula", "content": "$Q = m \\\\times c \\\\times \\\\Delta T$" },
+      { "label": "Step 2: Substitute values", "content": "$Q = 5 \\\\times 1 \\\\times 80$" }
+    ], "answer": "Q = 400 kcal" },
+
+    { "type": "solved_example", "title": "Solved Example 2 — Final Temperature After Heat Exchange", "question": "A copper sphere at 100°C is dropped into water at 20°C contained in a copper calorimeter. Find the final temperature T of the mixture.", "given": [
+      { "key": "Copper sphere", "value": "mass = 100 g, initial temperature = 100°C" },
+      { "key": "Water", "value": "mass = 195 g, initial temperature = 20°C" },
+      { "key": "Copper calorimeter", "value": "mass = 50 g" },
+      { "key": "c (copper)", "value": "0.1 cal/g°C" },
+      { "key": "c (water)", "value": "1 cal/g°C" }
+    ], "steps": [
+      { "label": "Step 1: Heat lost by copper ball", "content": "$Q = 100 \\\\times 0.1 \\\\times (100 - T) = 10(100 - T)$" },
+      { "label": "Step 2: Heat gained by water", "content": "$Q_1 = 195 \\\\times 1 \\\\times (T - 20)$" },
+      { "label": "Step 3: Heat gained by calorimeter", "content": "$Q_2 = 50 \\\\times 0.1 \\\\times (T - 20) = 5(T - 20)$" },
+      { "label": "Step 4: Apply principle of heat exchange (Q = Q₁ + Q₂)", "content": "$10(100 - T) = 195(T - 20) + 5(T - 20)$\n$10(100 - T) = 200(T - 20)$\n$1000 - 10T = 200T - 4000$\n$5000 = 210T$" }
+    ], "answer": "T = 23.8°C" },
+
+    { "type": "solved_example", "title": "Solved Example 3 — Ice Melted by Steam", "question": "Find the mass of ice melted when steam at 97°C is passed into ice at 0°C.", "given": [
+      { "key": "Steam", "value": "mass = 80 g, temperature = 97°C" },
+      { "key": "Ice", "value": "temperature = 0°C" },
+      { "key": "L_melt", "value": "80 cal/g" },
+      { "key": "L_vap", "value": "540 cal/g" }
+    ], "steps": [
+      { "label": "Step 1: Heat released during conversion of steam (97°C) → water (97°C)", "content": "$Q_1 = m_{\\\\text{steam}} \\\\times L_{\\\\text{vap}} = 80 \\\\times 540 = 43200 \\\\text{ cal}$" },
+      { "label": "Step 2: Heat released during cooling of water from 97°C → 0°C", "content": "$Q_2 = m \\\\times c \\\\times \\\\Delta T = 80 \\\\times 1 \\\\times 97 = 7760 \\\\text{ cal}$" },
+      { "label": "Step 3: Total heat gained by ice", "content": "$Q_{\\\\text{total}} = 43200 + 7760 = 50960 \\\\text{ cal}$" },
+      { "label": "Step 4: Find mass of ice melted", "content": "$m_{\\\\text{ice}} \\\\times L_{\\\\text{melt}} = 50960$\n$m_{\\\\text{ice}} \\\\times 80 = 50960$" }
+    ], "answer": "m_ice = 637 g of ice will melt; 50960 cal is transferred to the ice." },
+
+    { "type": "callout", "variant": "info", "title": "Books are My Friends", "body": "1. *A Textbook of Heat* — J.B. Rajam\n2. *Heat* — V.N. Kelkar\n3. *A Treatise on Heat* — Saha and Srivastava" },
+
+    { "type": "heading", "level": 2, "text": "📝 Exercise" },
+    { "type": "heading", "level": 3, "text": "1. Fill in the Blanks and Rewrite the Sentence" },
+    { "type": "exercise", "num": "Q1a", "question": "The amount of water vapour in air is determined in terms of its ……………" },
+    { "type": "exercise", "num": "Q1b", "question": "If objects of equal masses are given equal heat, their final temperature will be different. This is due to difference in their ……………" },
+    { "type": "exercise", "num": "Q1c", "question": "During transformation of liquid phase to solid phase, the latent heat is ……………" },
+
+    { "type": "heading", "level": 3, "text": "2. Observe the Volume–Temperature Graph" },
+    { "type": "exercise", "num": "Q2", "question": "Considering the change in volume of water as its temperature is raised from 0°C, discuss the difference in the behaviour of water and other substances. What is this behaviour of water called?" },
+    { "type": "figure", "num": "Ex-2", "caption": "Volume vs. temperature graph for 1 kg of water", "prompt": "Draw a graph with temperature (°C) on the x-axis starting from 0 and volume on the y-axis, showing the curve dipping to a minimum at 4°C before rising, for use in the exercise question." },
+
+    { "type": "exercise", "num": "Q3", "question": "What is meant by specific heat capacity? How will you prove experimentally that different substances have different specific heat capacities?" },
+    { "type": "exercise", "num": "Q4", "question": "While deciding the unit for heat, which temperature interval is chosen? Why?" },
+
+    { "type": "heading", "level": 3, "text": "5. Explain the Following Temperature vs. Time Graph" },
+    { "type": "figure", "num": "Ex-5", "caption": "Temperature vs. time graph showing flat portions at 0°C and 100°C", "prompt": "Draw a graph with time on the x-axis and temperature on the y-axis showing a rising line with two flat horizontal segments at 0°C and 100°C, for use in the exercise question." },
+    { "type": "exercise", "num": "Q5", "question": "Explain the temperature vs. time graph shown above, describing what happens during each segment of the curve." },
+
+    { "type": "heading", "level": 3, "text": "6. Explain the Following" },
+    { "type": "exercise", "num": "Q6a", "question": "What is the role of anomalous behaviour of water in preserving aquatic life in regions of cold climate?" },
+    { "type": "exercise", "num": "Q6b", "question": "How can you relate the formation of water droplets on the outer surface of a bottle taken out of a refrigerator with formation of dew?" },
+    { "type": "exercise", "num": "Q6c", "question": "In cold regions in winter, rocks crack due to anomalous expansion of water." },
+
+    { "type": "heading", "level": 3, "text": "7. Answer the Following" },
+    { "type": "exercise", "num": "Q7a", "question": "What is meant by latent heat? How will the state of matter transform if latent heat is given off?" },
+    { "type": "exercise", "num": "Q7b", "question": "Which principle is used to measure the specific heat capacity of a substance?" },
+    { "type": "exercise", "num": "Q7c", "question": "Explain the role of latent heat in the change of state of a substance." },
+    { "type": "exercise", "num": "Q7d", "question": "On what basis and how will you determine whether air is saturated with vapour or not?" },
+
+    { "type": "heading", "level": 3, "text": "8. Read the Paragraph and Answer the Questions" },
+    { "type": "paragraph", "text": "*If heat is exchanged between a hot and cold object, the temperature of the cold object goes on increasing due to gain of energy and the temperature of the hot object goes on decreasing due to loss of energy. The change in temperature continues till the temperatures of both objects attain the same value...*" },
+    { "type": "exercise", "num": "Q8i", "question": "Heat is transferred from where to where?" },
+    { "type": "exercise", "num": "Q8ii", "question": "Which principle do we learn about from this process?" },
+    { "type": "exercise", "num": "Q8iii", "question": "How will you state the principle briefly?" },
+    { "type": "exercise", "num": "Q8iv", "question": "Which property of the substance is measured using this principle?" },
+
+    { "type": "heading", "level": 3, "text": "9. Solve the Following Problems" },
+    { "type": "exercise", "num": "Q9a", "question": "Equal heat is given to two objects A and B of mass 1 g. Temperature of A increases by 3°C and B by 5°C. Which object has more specific heat? And by what factor?" },
+    { "type": "exercise", "num": "Q9b", "question": "Liquid ammonia is used in ice factories for making ice from water. If water at 20°C is to be converted into 2 kg of ice at 0°C, how many grams of ammonia are to be evaporated?\n*(Given: Latent heat of vaporisation of ammonia = 341 cal/g)*\n**Answer: 586.4 g**" },
+    { "type": "exercise", "num": "Q9c", "question": "A thermally insulated pot has 150 g of ice at temperature 0°C. How much steam of 100°C has to be mixed with it, so that water of temperature 50°C is obtained?\n*(Given: Latent heat of melting of ice = 80 cal/g; latent heat of vaporisation of water = 540 cal/g; specific heat of water = 1 cal/g°C)*\n**Answer: 33 g**" },
+    { "type": "exercise", "num": "Q9d", "question": "A calorimeter has mass 100 g and specific heat 0.1 kcal/kg°C. It contains 250 g of liquid at 30°C with specific heat 0.4 kcal/kg°C. If a piece of ice of mass 10 g at 0°C is dropped in, what will be the temperature of the mixture?\n**Answer: 20.8°C**" },
+
+    { "type": "heading", "level": 3, "text": "Project" },
+    { "type": "paragraph", "text": "Take help of your teachers to make a working model of Hope's apparatus and perform the experiment. Verify the results you obtain." },
+
+    { "type": "callout", "variant": "summary", "title": "Quick Reference — Key Formulas", "body": "" },
+    { "type": "table", "headers": ["Formula", "Description"], "rows": [
+      ["Q = m × c × ΔT", "Heat absorbed or released by an object"],
+      ["Q = m × L", "Heat absorbed/released during phase change (L = latent heat)"],
+      ["%RH = (actual vapour mass / saturation vapour mass) × 100", "Relative humidity"],
+      ["Q lost = Q gained", "Principle of heat exchange (calorimetry)"],
+      ["1 cal = 4.18 J", "Calorie–Joule conversion"],
+      ["Density of water is maximum at 4°C", "Anomalous behaviour of water"]
+    ] }
+  ]
+}

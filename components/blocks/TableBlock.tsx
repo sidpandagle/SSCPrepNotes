@@ -1,3 +1,4 @@
+import { Inline } from '@/components/Inline';
 import type { TableBlock as T } from '@/lib/content-schema';
 
 export function TableBlock({ block }: { block: T }) {
@@ -18,7 +19,7 @@ export function TableBlock({ block }: { block: T }) {
           {block.rows.map((row, ri) => (
             <tr key={ri} className={ri % 2 === 1 ? 'bg-gray-50 dark:bg-gray-800/50' : ''}>
               {row.map((cell, ci) => (
-                <td key={ci} className="px-3 py-2 border-b border-gray-200 dark:border-gray-700">{cell}</td>
+                <td key={ci} className="px-3 py-2 border-b border-gray-200 dark:border-gray-700"><Inline text={cell} /></td>
               ))}
             </tr>
           ))}

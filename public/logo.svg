@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#4F46E5"/>
+  <path d="M32 16c-3.5-2.5-9-4-15-4-1.1 0-2 .9-2 2v26c0 1.1.9 2 2 2 6 0 11.5 1.5 15 4z" fill="#FFFFFF"/>
+  <path d="M32 16c3.5-2.5 9-4 15-4 1.1 0 2 .9 2 2v26c0 1.1-.9 2-2 2-6 0-11.5 1.5-15 4z" fill="#E0E7FF"/>
+  <path d="M32 16v30" stroke="#4F46E5" stroke-width="1.5"/>
+  <path d="M21 31l6.5 6.5L43 23" stroke="#22C55E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="76" y="42" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#4F46E5">Prep<tspan fill="#475569">Notes</tspan></text>
+</svg>

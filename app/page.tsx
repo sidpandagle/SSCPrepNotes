@@ -9,7 +9,7 @@ export default function LibraryPage() {
     <div className="min-h-screen">
       {/* Header */}
       <header className="sticky top-0 z-10 bg-white dark:bg-gray-950 border-b border-gray-200 dark:border-gray-800 px-6 py-3 flex items-center justify-between no-print">
-        <h1 className="text-lg font-bold text-gray-900 dark:text-gray-100">SSCPrepNotes</h1>
+        <h1 className="text-lg font-bold text-gray-900 dark:text-gray-100">PrepNotes</h1>
         <div className="flex items-center gap-3">
           <SearchBar />
           <ThemeToggle />

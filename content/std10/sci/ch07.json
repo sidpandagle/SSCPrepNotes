@@ -1,0 +1,231 @@
+{
+  "title": "Lenses",
+  "num": "07",
+  "subject": "Science",
+  "grade": "10",
+  "emoji": "🔍",
+  "topics": ["Types of Lenses", "Ray Diagrams", "Lens Formula and Magnification", "Power of a Lens", "Human Eye", "Defects of Vision"],
+  "blocks": [
+    { "type": "callout", "variant": "info", "title": "Chapter Overview", "body": "- Lenses and their types\n- Ray diagrams for refracted light\n- Sign convention\n- Working of the human eye and its lens\n- Defects of vision and their correction\n- Uses of lenses" },
+    { "type": "callout", "variant": "question", "title": "Can you recall?", "body": "1. Indicate the following terms related to spherical mirrors: poles, centre of curvature, radius of curvature, principal focus.\n2. How are concave and convex mirrors constructed?" },
+
+    { "type": "heading", "level": 2, "text": "🔍 Lenses" },
+    { "type": "paragraph", "text": "You must have seen lenses used in day-to-day life. Some examples are: the lenses used by old persons for reading, the lens embedded in the front door of a house, and the lens a watchmaker attaches to his eye. Lenses are used in spectacles and in telescopes." },
+
+    { "type": "heading", "level": 2, "text": "🔍 7.1 Types of Lenses" },
+    { "type": "paragraph", "text": "**A lens is a transparent medium bound by two surfaces.** The lens which has two spherical surfaces puffed outward is called a **convex** or **double convex lens** — it is thicker near the centre than at the edges. The lens with both surfaces spherical on the inside is called a **concave** or **double concave lens** — it is thinner at the centre than at its edges." },
+    { "type": "figure", "num": "7.1", "caption": "Types of lenses: Biconvex, Plano-convex, Positive Meniscus, Biconcave, Plano-concave, Negative Meniscus", "prompt": "Draw six lens cross-sections in a row labelled Biconvex, Plano-convex, Positive Meniscus, Biconcave, Plano-concave, Negative Meniscus, each showing the curvature of its two surfaces." },
+    { "type": "paragraph", "text": "A ray of light gets refracted **twice** while passing through a lens — once while entering and once while emerging. Both surfaces of most lenses are parts of a sphere." },
+
+    { "type": "heading", "level": 2, "text": "🔍 7.2 Key Terms — Cross-sections of Lenses" },
+    { "type": "figure", "num": "7.2", "caption": "Cross-sections of convex (a) and concave (b) lenses showing surfaces S1 and S2, centres of curvature C1 and C2, and radii R1 and R2", "prompt": "Draw two lens cross-sections side by side — (a) convex, (b) concave — each labelled with surfaces S1 and S2, centres of curvature C1 and C2 on the principal axis, and radii R1 and R2 marked as dashed lines from the centres to the surfaces." },
+    { "type": "callout", "variant": "important", "title": "Key Definitions", "body": "- **Centre of curvature (C):** The centres of spheres whose parts form the surfaces of a lens are called its centres of curvature. A lens with two spherical surfaces has two centres: C₁ and C₂.\n- **Radius of curvature (R):** The radii (R₁ and R₂) of the spheres whose parts form the surfaces of a lens are called its radii of curvature.\n- **Principal axis:** The imaginary line passing through both centres of curvature is called the principal axis of the lens.\n- **Optical centre (O):** The point inside a lens on the principal axis through which light rays pass without changing their path is called the optical centre.\n- **Principal focus (F):** When light rays parallel to the principal axis are incident on a convex lens, they converge to a point on the principal axis called the principal focus. A convex lens has two principal foci: F₁ and F₂.\n- **Focal length (f):** The distance between the optical centre and the principal focus of a lens is called its focal length." },
+    { "type": "figure", "num": "7.3", "caption": "Optical centre of a lens: rays P₁Q₁, P₂Q₂ passing through O without bending", "prompt": "Draw a lens with its optical centre O marked on the principal axis, and two rays P1Q1 and P2Q2 passing straight through O without changing direction." },
+    { "type": "paragraph", "text": "Light rays parallel to the principal axis falling on a **convex lens** converge to a focus → called a **converging lens**." },
+    { "type": "paragraph", "text": "Light rays parallel to the principal axis falling on a **concave lens** diverge, appearing to come from a point on the principal axis → called a **diverging lens**." },
+    { "type": "figure", "num": "7.4", "caption": "Principal foci F₁ and F₂ of convex (a) and concave (b) lenses", "prompt": "Draw two diagrams: (a) a convex lens with parallel rays converging to focus F2 on one side and F1 marked symmetrically on the other side; (b) a concave lens with parallel rays diverging, with dashed lines tracing back to focus F1." },
+    { "type": "callout", "variant": "example", "title": "Try This — Measuring Focal Length", "body": "**Material:** Convex lens, screen, metre scale, stand.\n\n**Method:** Keep the screen fixed and obtain a clear image of a distant object (tree or building) on the screen. Measure the distance between the screen and the lens — this is the **focal length**. Turn the other side of the lens towards the screen and repeat. Compare both distances.\n\nThe image of a distant object forms close to the focus of the lens, so this distance equals the focal length. A concave lens cannot form a real image on the screen." },
+
+    { "type": "heading", "level": 2, "text": "💡 7.3 Images Formed by Convex Lenses" },
+    { "type": "paragraph", "text": "Use the following three rules to draw ray diagrams for convex lenses:" },
+    { "type": "callout", "variant": "important", "title": "Rules for Ray Diagrams — Convex Lens", "body": "- **Rule 1:** A ray parallel to the principal axis refracts and passes through the principal focus F₂.\n- **Rule 2:** A ray passing through the principal focus F₁ refracts parallel to the principal axis.\n- **Rule 3:** A ray passing through the optical centre O passes straight through without changing direction." },
+    { "type": "figure", "num": "7.5", "caption": "Three standard rays for convex lens ray diagrams", "prompt": "Draw a convex lens with three rays: one parallel to the axis bending to pass through F2, one through F1 emerging parallel to the axis, and one through the optical centre O passing straight without bending." },
+    { "type": "callout", "variant": "example", "title": "Try This — Candle and Convex Lens", "body": "**Material:** Convex lens, screen, metre scale, stand, candle.\n\n**Method:**\n1. Draw a straight line along the centre of a long table.\n2. Place the lens on the stand at the central point (O).\n3. Place the screen on one side; move it to get a clear image of a distant object. Mark this position F₂.\n4. Measure O to F₂. Mark the point 2F₂ at double this distance.\n5. Repeat on the other side to mark F₁ and 2F₁.\n6. Place a burning candle beyond 2F₁ and get a clear image on the screen.\n7. Repeat with the candle at: beyond 2F₁, at 2F₁, between 2F₁ and F₁, at F₁, and between F₁ and O." },
+    { "type": "figure", "num": "7.6", "caption": "Candle, convex lens, and screen arrangement on a table", "prompt": "Draw a table with markings O, F1, 2F1 on the left and O, F2, 2F2 on the right of a convex lens on a stand, with a burning candle placed at various positions and a screen on the opposite side." },
+    { "type": "callout", "variant": "question", "title": "Can you recall?", "body": "What are real and virtual images? How will you find out whether an image is real or virtual? Can a virtual image be obtained on a screen?" },
+    { "type": "paragraph", "text": "**Example:** Object AB placed beyond 2F₁. Ray BC (parallel to axis) refracts through F₂ along CT. Ray BO (through optical centre) goes along OS. They intersect at B′ — the image of B. Since A is on the principal axis, its image A′ is on the axis. Thus A′B′ is the real, inverted, diminished image of AB." },
+    { "type": "figure", "num": "7.7", "caption": "Real image formed by a convex lens: object beyond 2F₁, image between F₂ and 2F₂", "prompt": "Draw a convex lens with object AB placed beyond 2F1; show ray BC parallel to axis refracting through F2 along CT, and ray BO through optical centre continuing as OS, intersecting at B' to form image A'B' between F2 and 2F2 — smaller and inverted." },
+
+    { "type": "heading", "level": 3, "text": "📊 Image Formation Table — Convex Lens" },
+    { "type": "table", "headers": ["S. No.", "Position of Object", "Position of Image", "Size of Image", "Nature of Image"], "rows": [
+      ["1", "At infinity", "At focus F₂", "Point image", "Real and inverted"],
+      ["2", "Beyond 2F₁", "Between F₂ and 2F₂", "Smaller", "Real and inverted"],
+      ["3", "At 2F₁", "At 2F₂", "Same size", "Real and inverted"],
+      ["4", "Between F₁ and 2F₁", "Beyond 2F₂", "Larger", "Real and inverted"],
+      ["5", "At focus F₁", "At infinity", "Very large", "Real and inverted"],
+      ["6", "Between F₁ and O", "Same side as object", "Very large", "Virtual and erect"]
+    ] },
+
+    { "type": "heading", "level": 2, "text": "💡 7.4 Images Formed by Concave Lenses" },
+    { "type": "paragraph", "text": "Rules for concave lenses:" },
+    { "type": "callout", "variant": "important", "title": "Rules for Ray Diagrams — Concave Lens", "body": "- **Rule 1:** A ray parallel to the principal axis, after refraction, appears to diverge from the focus F₁ (extended backwards).\n- **Rule 2:** A ray directed towards the focus F₂ refracts parallel to the principal axis." },
+    { "type": "paragraph", "text": "**Example:** Object PQ between F₁ and 2F₁. Ray PA (parallel to axis) refracts along AD — extended backwards it appears to come from F₁. Ray PO (through O) continues straight. They intersect at P′, giving a virtual, erect, smaller image P′Q′." },
+    { "type": "figure", "num": "7.8", "caption": "Virtual image formed by a concave lens", "prompt": "Draw a concave lens with object PQ placed between F1 and 2F1 (on the F1 side); show ray PA parallel to axis refracting along AD with a dashed line traced back to F1, and ray PO through the optical centre continuing straight, intersecting at P' to form a smaller, erect, virtual image P'Q' on the same side as the object." },
+    { "type": "callout", "variant": "important", "title": "Key Result", "body": "The image formed by a concave lens is always virtual, erect, and smaller than the object." },
+
+    { "type": "heading", "level": 3, "text": "📊 Image Formation Table — Concave Lens" },
+    { "type": "table", "headers": ["Sr. No.", "Position of Object", "Position of Image", "Size of Image", "Nature of Image"], "rows": [
+      ["1", "At infinity", "At focus F₁", "Point image", "Virtual and erect"],
+      ["2", "Anywhere between O and infinity", "Between O and F₁", "Small", "Virtual and erect"]
+    ] },
+
+    { "type": "heading", "level": 2, "text": "⚖️ 7.5 Sign Convention" },
+    { "type": "callout", "variant": "question", "title": "Can you recall?", "body": "What is the Cartesian sign convention used for spherical mirrors?" },
+    { "type": "figure", "num": "7.9", "caption": "Cartesian sign convention: distances right of O are +ve, left of O are −ve; above principal axis is +ve, below is −ve", "prompt": "Draw a horizontal principal axis through optical centre O with a vertical axis through O; label the right side of O as positive distance, left side as negative; label above the principal axis as positive height and below as negative height." },
+    { "type": "callout", "variant": "important", "title": "Cartesian Sign Convention for Lenses", "body": "1. The object is always placed on the left of the lens. All distances are measured from the optical centre (O).\n2. Distances measured to the right of O are positive; to the left are negative.\n3. Distances perpendicular to the principal axis and above it are positive.\n4. Distances perpendicular to the principal axis and below it are negative.\n5. The focal length of a convex lens is positive; that of a concave lens is negative." },
+
+    { "type": "heading", "level": 2, "text": "💡 7.6 Lens Formula" },
+    { "type": "callout", "variant": "important", "title": "Lens Formula", "body": "The formula relating the object distance (u), image distance (v), and focal length (f) is called the lens formula:" },
+    { "type": "formula", "label": "Lens Formula", "latex": "\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}" },
+    { "type": "paragraph", "text": "This formula is valid for any spherical lens at any object distance. Sign convention must be applied correctly." },
+
+    { "type": "heading", "level": 2, "text": "💡 7.7 Magnification" },
+    { "type": "callout", "variant": "important", "title": "Magnification", "body": "The magnification (M) due to a lens is the ratio of the height of the image (h₂) to the height of the object (h₁):" },
+    { "type": "formula", "label": "Magnification (height ratio) — equation (1)", "latex": "M = \\frac{h_2}{h_1} \\quad \\text{...(1)}" },
+    { "type": "paragraph", "text": "Magnification is also related to object and image distances:" },
+    { "type": "formula", "label": "Magnification (distance ratio) — equation (2)", "latex": "M = \\frac{v}{u} \\quad \\text{...(2)}" },
+    { "type": "callout", "variant": "question", "title": "Use your brain power!", "body": "From equations (1) and (2), what is the relation between h₁, h₂, u, and v?" },
+
+    { "type": "heading", "level": 2, "text": "💡 7.8 Power of a Lens" },
+    { "type": "callout", "variant": "important", "title": "Power of a Lens", "body": "The capacity of a lens to converge or diverge incident rays is called its power (P)." },
+    { "type": "formula", "label": "Power of a lens", "latex": "P = \\frac{1}{f}" },
+    { "type": "paragraph", "text": "where f is in metres. The unit of power is the **Dioptre (D)**." },
+
+    { "type": "heading", "level": 2, "text": "💡 7.9 Combination of Lenses" },
+    { "type": "callout", "variant": "important", "title": "Combined Focal Length and Power", "body": "If two lenses with focal lengths f₁ and f₂ are in contact:" },
+    { "type": "formula", "label": "Combined focal length of two lenses in contact", "latex": "\\frac{1}{f} = \\frac{1}{f_1} + \\frac{1}{f_2}" },
+    { "type": "paragraph", "text": "If their powers are P₁ and P₂:" },
+    { "type": "formula", "label": "Combined power of two lenses in contact", "latex": "P = P_1 + P_2" },
+    { "type": "callout", "variant": "important", "title": "Combined Power Result", "body": "When two lenses are in contact, the total power equals the sum of their individual powers." },
+
+    { "type": "heading", "level": 2, "text": "🔬 7.10 Solved Examples" },
+
+    { "type": "solved_example", "title": "Solved Example 1 — Image formed by a convex lens", "question": "An object of height 5 cm is placed at a distance of 20 cm in front of a convex lens of focal length 10 cm. Find the position of the image, its height, and the magnification.", "given": [
+        { "key": "h₁", "value": "5 cm" },
+        { "key": "f", "value": "10 cm" },
+        { "key": "u", "value": "−20 cm" }
+      ], "steps": [
+        { "label": "Step 1: Apply the lens formula", "content": "$\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$\n$\\frac{1}{v} - \\frac{1}{-20} = \\frac{1}{10}$\n$\\frac{1}{v} = \\frac{1}{10} - \\frac{1}{20} = \\frac{1}{20}$\n$v = 20 \\text{ cm}$" },
+        { "label": "Step 2: Find magnification", "content": "$M = \\frac{v}{u} = \\frac{20}{-20} = -1$" },
+        { "label": "Step 3: Find image height", "content": "$h_2 = M \\times h_1 = -1 \\times 5 = -5 \\text{ cm}$" }
+      ], "answer": "Image is at 20 cm on the other side of the lens. M = −1 means the image is real, inverted, and same size as the object." },
+
+    { "type": "solved_example", "title": "Solved Example 2 — Power of a convex lens", "question": "A convex lens has a focal length of 20 cm. Find its power.", "given": [
+        { "key": "f", "value": "20 cm = 0.2 m" }
+      ], "steps": [
+        { "label": "Step 1: Apply the power formula", "content": "$P = \\frac{1}{f} = \\frac{1}{0.2}$" }
+      ], "answer": "P = 5 D (positive, so the lens is convex)" },
+
+    { "type": "solved_example", "title": "Solved Example 3 — Lens with given power", "question": "The power of a lens is +1.5 D. Find its focal length and identify the type of lens and the defect it corrects.", "given": [
+        { "key": "P", "value": "+1.5 D" }
+      ], "steps": [
+        { "label": "Step 1: Find focal length", "content": "$f = \\frac{1}{P} = \\frac{1}{1.5} \\approx +0.67 \\text{ m}$" }
+      ], "answer": "Focal length = +0.67 m; the lens is convex; defect corrected is farsightedness (hypermetropia)." },
+
+    { "type": "solved_example", "title": "Solved Example 4 — Object 25 cm from converging lens (f = 10 cm)", "question": "An object of height 5 cm is placed 25 cm from a converging lens of focal length 10 cm. Find the image distance, magnification, and image height.", "given": [
+        { "key": "h₁", "value": "5 cm" },
+        { "key": "u", "value": "−25 cm" },
+        { "key": "f", "value": "10 cm" }
+      ], "steps": [
+        { "label": "Step 1: Find image distance", "content": "$\\frac{1}{v} = \\frac{1}{f} + \\frac{1}{u} = \\frac{1}{10} + \\frac{1}{-25} = \\frac{5-2}{50} = \\frac{3}{50}$\n$v \\approx 16.7 \\text{ cm}$" },
+        { "label": "Step 2: Find magnification", "content": "$M = \\frac{v}{u} = \\frac{16.7}{-25} \\approx -0.67$" },
+        { "label": "Step 3: Find image height", "content": "$h_2 = -0.67 \\times 5 \\approx -3.3 \\text{ cm}$" }
+      ], "answer": "Image at 16.7 cm, size 3.3 cm, real and inverted." },
+
+    { "type": "solved_example", "title": "Solved Example 5 — Three lenses in contact", "question": "Three lenses of powers 2 D, 2.5 D, and 1.7 D are placed in contact. Find the total power of the combination.", "given": [
+        { "key": "P₁", "value": "2 D" },
+        { "key": "P₂", "value": "2.5 D" },
+        { "key": "P₃", "value": "1.7 D" }
+      ], "steps": [
+        { "label": "Step 1: Add the powers", "content": "$P = P_1 + P_2 + P_3 = 2 + 2.5 + 1.7$" }
+      ], "answer": "P = 6.2 D" },
+
+    { "type": "solved_example", "title": "Solved Example 6 — Virtual image (diverging lens)", "question": "An object is placed 60 cm from a lens, and a virtual image is formed at 20 cm. Find the focal length and identify the type of lens.", "given": [
+        { "key": "u", "value": "−60 cm" },
+        { "key": "v", "value": "−20 cm" }
+      ], "steps": [
+        { "label": "Step 1: Apply the lens formula to find f", "content": "$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u} = \\frac{1}{-20} - \\frac{1}{-60} = -\\frac{3}{60} + \\frac{1}{60} = -\\frac{2}{60}$\n$f = -30 \\text{ cm}$" }
+      ], "answer": "f = −30 cm; the lens is diverging (concave)." },
+
+    { "type": "heading", "level": 2, "text": "👁️ 7.11 Human Eye and Working of Its Lens" },
+    { "type": "callout", "variant": "example", "title": "Observe and Discuss", "body": "Study a model depicting the construction of the human eye with your teacher." },
+    { "type": "callout", "variant": "important", "title": "Structure of the Human Eye", "body": "- **Cornea:** Thin transparent cover; maximum refraction of incident light occurs here.\n- **Iris:** Dark, fleshy screen behind the cornea; its colour varies among people.\n- **Pupil:** Small hole of changing diameter at the centre of the iris; controls the amount of light entering the eye.\n- **Crystalline lens:** Double convex transparent lens behind the pupil; fine-tunes focal length.\n- **Retina:** Screen of light-sensitive cells; creates real and inverted image of objects.\n- **Optic nerve:** Conveys electrical signals from retina to brain." },
+    { "type": "figure", "num": "7.10", "caption": "Cross-section of the human eye: Cornea, Iris, Pupil, Crystalline lens, Retina, Choroid, Sclerotic coat, Optic nerve, Optic disc, Ciliary muscles", "prompt": "Draw a cross-sectional diagram of the human eyeball labelling Cornea at the front, Iris and Pupil behind it, Crystalline lens behind the pupil, Ciliary muscles attached to the lens, Retina lining the back of the eye, Choroid and Sclerotic coat as outer layers, and the Optic nerve and Optic disc exiting the back of the eye." },
+    { "type": "paragraph", "text": "**Accommodation:** When viewing distant objects the lens flattens (focal length increases). When viewing nearby objects the lens becomes more rounded (focal length decreases). This ability to change focal length as needed is called the **power of accommodation**." },
+    { "type": "figure", "num": "7.11", "caption": "Lens shape change: (a) flat for distant objects, (b) rounded for nearby objects", "prompt": "Draw two diagrams of the crystalline lens: (a) a flatter lens shape with parallel rays from a distant object focusing on the retina, (b) a more rounded/curved lens shape with diverging rays from a nearby object focusing on the retina." },
+    { "type": "callout", "variant": "info", "title": "Do you know?", "body": "- The eyeball is approximately spherical with a diameter of about 2.4 cm.\n- In a relaxed state, the focal length of healthy eyes is 2 cm.\n- The other focus of the eye is on the retina.\n- The near point of a normal human eye is at 25 cm.\n- The far point of a normal human eye is at infinity." },
+    { "type": "callout", "variant": "example", "title": "Try this — Near and far vision", "body": "1. Try to read a book keeping it very far from your eyes.\n2. Try to read a book keeping it very close to your eyes.\n3. Try to read a book at a distance of 25 cm. At which distance do you see the letters most clearly? Why?" },
+
+    { "type": "heading", "level": 2, "text": "👁️ 7.12 Defects of Vision and Their Corrections" },
+    { "type": "paragraph", "text": "Some people cannot see clearly due to loss of accommodation power. There are three main refraction defects:" },
+
+    { "type": "heading", "level": 3, "text": "1. 🔍 Nearsightedness (Myopia)" },
+    { "type": "callout", "variant": "important", "title": "Myopia", "body": "In myopia, the eye can see nearby objects clearly but distant objects appear indistinct. The image of a distant object forms in front of the retina." },
+    { "type": "paragraph", "text": "**Causes:**\n1. Increased curvature of cornea and eye lens — converging power is too large.\n2. Elongation of the eyeball — distance between lens and retina increases." },
+    { "type": "paragraph", "text": "**Correction:** Spectacles with a **concave lens** of appropriate focal length diverge the rays before they reach the eye lens, so the image falls on the retina. A negative power lens is required." },
+    { "type": "figure", "num": "7.12", "caption": "Myopia: image in front of retina; corrected using a concave lens", "prompt": "Draw two diagrams: (a) an eye where converging rays from a distant object form an image in front of the retina (myopia, uncorrected), (b) the same eye with a concave lens placed in front diverging the rays so the image now falls correctly on the retina." },
+
+    { "type": "heading", "level": 3, "text": "2. 🔍 Farsightedness (Hypermetropia)" },
+    { "type": "callout", "variant": "important", "title": "Hypermetropia", "body": "In hypermetropia, the eye can see distant objects clearly but nearby objects appear indistinct. The image of a nearby object forms behind the retina. The near point shifts beyond 25 cm." },
+    { "type": "paragraph", "text": "**Causes:**\n1. Decreased curvature of cornea and eye lens — converging power is too low.\n2. Flattening of the eyeball — distance between lens and retina decreases." },
+    { "type": "paragraph", "text": "**Correction:** Spectacles with a **convex lens** of appropriate focal length converge the rays, bringing the image onto the retina. A positive power lens is required." },
+    { "type": "figure", "num": "7.13", "caption": "Hypermetropia: image behind retina; corrected using a convex lens", "prompt": "Draw two diagrams: (a) an eye where rays from a nearby object converge to form an image behind the retina (hypermetropia, uncorrected), (b) the same eye with a convex lens placed in front converging the rays earlier so the image now falls correctly on the retina." },
+
+    { "type": "heading", "level": 3, "text": "3. 🔍 Presbyopia" },
+    { "type": "callout", "variant": "important", "title": "Presbyopia", "body": "In presbyopia, the focusing power of the eye lens decreases with age. The muscles near the lens lose their ability to change the focal length, causing the near point to shift farther away." },
+    { "type": "paragraph", "text": "- When a person suffers from **both** myopia and hypermetropia, **bifocal lenses** are needed.\n- **Upper part** of bifocal lens = concave (corrects myopia).\n- **Lower part** of bifocal lens = convex (corrects hypermetropia)." },
+    { "type": "callout", "variant": "tip", "title": "Internet — Use Your Friend", "body": "Find more information at www.physics.org and www.britannica.com. Survey students in your class who wear spectacles: record their lens powers and identify which defect is most common." },
+
+    { "type": "heading", "level": 2, "text": "👁️ 7.13 Persistence of Vision and Colour Perception" },
+    { "type": "callout", "variant": "important", "title": "Persistence of Vision", "body": "The image on the retina persists for 1/16th of a second after the object is removed. This is called persistence of vision." },
+    { "type": "callout", "variant": "info", "title": "How do we perceive colours?", "body": "- Rod-shaped cells respond to light intensity (brightness/dimness).\n- Cone-shaped cells respond to colour (red, green, blue).\n- In dim light, only rod cells function — we cannot perceive colours.\n- Colour blindness: some people lack cone cells for certain colours and cannot distinguish those colours. Their overall vision is otherwise normal." },
+
+    { "type": "heading", "level": 2, "text": "👁️ 7.14 Apparent Size of an Object" },
+    { "type": "paragraph", "text": "The apparent size of an object depends on the angle it subtends at the eye. An object PQ at a smaller distance subtends a larger angle α than the same-sized object P₁Q₁ farther away (angle β < α), so PQ appears bigger." },
+    { "type": "callout", "variant": "question", "title": "Use your brain power!", "body": "1. Why do we bring a small object near our eyes to see it clearly?\n2. If we bring an object closer than 25 cm, why can we not see it clearly even though it subtends a bigger angle?" },
+
+    { "type": "heading", "level": 2, "text": "💡 7.15 Uses of Lenses" },
+    { "type": "heading", "level": 3, "text": "Use of Concave Lenses" },
+    { "type": "table", "headers": ["Application", "Role of Concave Lens"], "rows": [
+      ["Medical equipment, scanner, CD player", "Used with laser light for proper working"],
+      ["Peephole in door", "Forms wide-angle view of outside"],
+      ["Spectacles (myopia correction)", "Diverges rays to shift image onto retina"],
+      ["Torch", "Spreads light from a small bulb widely"],
+      ["Camera, telescope, microscope (front of eyepiece)", "Improves image quality"]
+    ] },
+
+    { "type": "heading", "level": 3, "text": "Use of Convex Lenses" },
+    { "type": "paragraph", "text": "**a. Simple Microscope:** A convex lens with small focal length produces a virtual, erect, and magnified image. Called a simple microscope or **magnifying lens** — can produce up to 20× magnification. Used for watch repair, testing precious gems." },
+    { "type": "figure", "num": "7.14", "caption": "Simple microscope: (a) object close to lens, (b) object at focus", "prompt": "Draw two diagrams of a convex lens used as a simple microscope: (a) object placed close to the lens producing a magnified virtual image, (b) object placed at the focus producing a virtual image at infinity, with eye positioned on the other side viewing through the lens in both cases." },
+    { "type": "paragraph", "text": "**b. Compound Microscope:** Used to observe minute objects (blood cells, bacteria) that cannot be sufficiently magnified by a simple microscope." },
+    { "type": "callout", "variant": "info", "title": "Compound Microscope", "body": "- Made of two convex lenses: objective (smaller cross-section, shorter focal length) and eyepiece (larger cross-section, longer focal length).\n- Magnification occurs in two stages — image from objective acts as object for the eyepiece.\n- Both lenses are fitted inside a metallic tube with adjustable separation." },
+    { "type": "figure", "num": "7.15", "caption": "Compound microscope showing objective lens, eyepiece, and two-stage magnification", "prompt": "Draw a metallic tube containing two convex lenses: the objective lens (smaller, shorter focal length) near the object forming a real magnified image, and the eyepiece (larger, longer focal length) near the eye further magnifying that image into a final virtual image, with ray paths shown through both lenses." },
+    { "type": "paragraph", "text": "**c. Telescope:** Used to see distant objects clearly in magnified form." },
+    { "type": "callout", "variant": "info", "title": "Types of Telescopes", "body": "- Refracting telescope: Uses lenses.\n- Reflecting telescope: Uses mirrors and lenses.\n\nIn both, the objective lens has a large diameter and longer focal length to collect maximum light. The eyepiece has a smaller size and shorter focal length. The image formed by the objective acts as the object for the eyepiece." },
+    { "type": "figure", "num": "7.16", "caption": "Refracting telescope: objective lens (large, long f) and eyepiece (small, short f)", "prompt": "Draw a refracting telescope tube with a large-diameter, long-focal-length objective lens at one end forming a real image, and a small-diameter, short-focal-length eyepiece at the other end magnifying that image for the eye, with parallel light rays entering from a distant object." },
+    { "type": "paragraph", "text": "**d. Other Optical Instruments:** Convex lenses are used in cameras, projectors, and spectrographs." },
+    { "type": "paragraph", "text": "**e. Spectacles:** Convex lenses correct farsightedness; concave lenses correct nearsightedness." },
+    { "type": "callout", "variant": "example", "title": "Try this — Persistence of Vision", "body": "1. Rotate a burning incense stick fast in a circle — you see a complete circle of light.\n2. Draw a cage on one side of a cardboard and a bird on the other. Twist a thread holding the cardboard and release — you see the bird inside the cage." },
+
+    { "type": "heading", "level": 2, "text": "📝 Exercise" },
+    { "type": "heading", "level": 3, "text": "1. Match the columns" },
+    { "type": "table", "headers": ["Defect", "Lens Used", "What can be seen clearly"], "rows": [
+      ["Farsightedness", "Convex lens", "Nearby objects"],
+      ["Presbyopia", "Bifocal lens", "Both near and far"],
+      ["Nearsightedness", "Concave lens", "Far away objects"]
+    ] },
+    { "type": "exercise", "num": "Q2", "question": "Draw a figure explaining various terms related to a lens." },
+    { "type": "exercise", "num": "Q3", "question": "At which position will you keep an object in front of a convex lens to get a real image of the same size as the object? Draw a figure." },
+    { "type": "exercise", "num": "Q4a", "question": "Give scientific reasons: Simple microscope is used for watch repairs." },
+    { "type": "exercise", "num": "Q4b", "question": "Give scientific reasons: One can sense colours only in bright light." },
+    { "type": "exercise", "num": "Q4c", "question": "Give scientific reasons: We cannot clearly see an object kept less than 25 cm from the eye." },
+    { "type": "exercise", "num": "Q5", "question": "Explain the working of an astronomical telescope using refraction of light." },
+    { "type": "exercise", "num": "Q6a", "question": "Distinguish between: Farsightedness and Nearsightedness." },
+    { "type": "exercise", "num": "Q6b", "question": "Distinguish between: Concave lens and Convex lens." },
+    { "type": "exercise", "num": "Q7", "question": "What is the function of the iris and the muscles connected to the lens in the human eye?" },
+    { "type": "exercise", "num": "Project", "question": "Make a PowerPoint presentation about the construction and use of binoculars." },
+
+    { "type": "callout", "variant": "summary", "title": "Quick Reference — Key Formulas", "body": "" },
+    { "type": "table", "headers": ["Formula", "Description"], "rows": [
+      ["1/v − 1/u = 1/f", "Lens formula (sign convention applies)"],
+      ["M = h₂/h₁", "Magnification (ratio of image to object height)"],
+      ["M = v/u", "Magnification (ratio of image to object distance)"],
+      ["P = 1/f", "Power of a lens (f in metres, P in Dioptres)"],
+      ["1/f = 1/f₁ + 1/f₂", "Combined focal length of two lenses in contact"],
+      ["P = P₁ + P₂", "Combined power of lenses in contact"],
+      ["Near point (normal eye) = 25 cm", "Minimum distance of distinct vision"],
+      ["Far point (normal eye) = infinity", "Maximum distance of distinct vision"],
+      ["Persistence of vision = 1/16 s", "Duration image remains on retina"]
+    ], "caption": "Quick Reference" }
+  ]
+}

@@ -4,38 +4,276 @@
   "subject": "Science",
   "grade": "10",
   "emoji": "🌍",
-  "topics": ["Circular Motion", "Kepler's Laws", "Gravitation", "Free Fall", "Escape Velocity"],
+  "topics": ["Gravitation", "Circular Motion", "Kepler's Laws", "Newton's Universal Law", "Free Fall", "Escape Velocity"],
   "blocks": [
-    { "type": "heading", "level": 2, "text": "📌 Introduction" },
-    { "type": "paragraph", "text": "**Gravitation** is the force of attraction between any two objects in the universe. The greater the mass, the stronger the pull." },
-    { "type": "callout", "variant": "important", "title": "Universal Law", "body": "Every object attracts every other object with a force proportional to the product of their masses and *inversely proportional* to the square of the distance between them." },
-    { "type": "heading", "level": 2, "text": "⚖️ Newton's Law of Gravitation" },
-    { "type": "scientist", "name": "Isaac Newton", "years": "1643–1727", "emoji": "🍎", "body": "Formulated the universal law of gravitation in 1687. He showed that the same force governing falling objects on Earth also keeps the Moon in orbit." },
-    { "type": "formula", "label": "Newton's Law of Gravitation", "latex": "F = \\frac{G\\,m_1\\,m_2}{r^2}" },
-    { "type": "table", "caption": "Important constants", "headers": ["Quantity", "Symbol", "Value"], "rows": [["Gravitational constant", "G", "6.674 × 10⁻¹¹ N m² kg⁻²"], ["Acceleration due to gravity (Earth)", "g", "9.8 m s⁻²"]] },
-    { "type": "ad_slot" },
-    { "type": "heading", "level": 2, "text": "🔬 Solved Example" },
+    { "type": "heading", "level": 2, "text": "🌍 Gravitation" },
+    { "type": "paragraph", "text": "The gravitational force is a **universal force** — it acts not only between two objects on Earth but between any two objects in the universe. Sir Isaac Newton discovered this force upon seeing an apple fall vertically from a tree. He concluded that the Earth must attract the apple toward its centre, and that this same force could act on distant objects like the Moon, other planets, and the Sun." },
+    { "type": "figure", "num": "1.1", "caption": "Gravitational force on a falling apple directed toward Earth's centre; also shows the gravitational force between Earth and the Moon (not to scale).", "prompt": "Earth at centre with an apple tree on the surface; arrow from apple pointing toward Earth's centre labelled 'gravitational force'; Moon in orbit to the right with arrow also pointing toward Earth; label 'not to scale'" },
+    { "type": "callout", "variant": "tip", "title": "Use of ICT", "body": "Collect videos and presentations about the gravitational force of different planets." },
+
+    { "type": "heading", "level": 2, "text": "🔄 Circular Motion and Centripetal Force" },
+    { "type": "callout", "variant": "example", "title": "Try This — Circular Motion with a String", "body": "Tie a stone to one end of a string and rotate it so the stone moves in a circle. As long as you hold the string, you pull the stone toward the centre — this is centripetal force. Release the string and the stone flies off **tangentially** to the circle at that instant." },
+    { "type": "figure", "num": "1.2", "caption": "(a) Stone tied to a string moving in a circular path; (b) stone flying off tangentially when string is released.", "prompt": "Two sub-diagrams: (a) stone on string rotating in a circle with arrow toward centre labelled 'centripetal force'; (b) string released, stone flying off tangentially with a straight arrow" },
+    { "type": "callout", "variant": "important", "title": "Centripetal Force", "body": "A force acts on any object moving along a circle, directed towards the centre of the circle. This is called the **centripetal force** — 'centripetal' means *centre-seeking*." },
+    { "type": "paragraph", "text": "The Moon goes round the Earth in a definite orbit. The Earth attracts the Moon toward itself, providing the centripetal force that keeps it in orbit. Similarly, the Sun attracts all planets — including the Earth — toward itself." },
+
+    { "type": "heading", "level": 2, "text": "🪐 Kepler's Laws" },
+    { "type": "paragraph", "text": "Johannes Kepler studied large amounts of data on planetary positions accumulated by the 16th century. He noticed that planetary motion follows three precise laws." },
+    { "type": "callout", "variant": "info", "title": "What is an Ellipse?", "body": "An ellipse is the curve obtained when a cone is cut by an inclined plane. It has two focal points F₁ and F₂ such that the sum of distances from any point on the curve to both foci is constant: $AF_1 + AF_2 = BF_1 + BF_2 = CF_1 + CF_2$." },
+    { "type": "figure", "num": "1.3", "caption": "An ellipse with two focal points F₁ and F₂.", "prompt": "Ellipse with two interior focal points labelled F₁ and F₂; three points A, B, C on the ellipse curve with dashed lines drawn to each focus" },
+
+    { "type": "heading", "level": 3, "text": "⚖️ Kepler's First Law" },
+    { "type": "callout", "variant": "important", "title": "Kepler's First Law", "body": "**The orbit of a planet is an ellipse with the Sun at one of the foci.**" },
+
+    { "type": "heading", "level": 3, "text": "⚖️ Kepler's Second Law" },
+    { "type": "callout", "variant": "important", "title": "Kepler's Second Law", "body": "**The line joining the planet and the Sun sweeps equal areas in equal intervals of time.**" },
+    { "type": "figure", "num": "1.4", "caption": "Elliptical orbit of a planet around the Sun. AB and CD are distances covered in equal time intervals; shaded areas ASB and CSD are equal.", "prompt": "Ellipse with Sun at one focus S; planet shown at positions A→B (near Sun, short arc) and C→D (far from Sun, long arc); shaded triangular areas ASB and CSD marked as equal" },
+
+    { "type": "heading", "level": 3, "text": "⚖️ Kepler's Third Law" },
+    { "type": "callout", "variant": "important", "title": "Kepler's Third Law", "body": "**The square of the period of revolution of a planet around the Sun is directly proportional to the cube of its mean distance from the Sun.** If $r$ is the average distance and $T$ is the period: $T^2 \\propto r^3$." },
+    { "type": "formula", "label": "Kepler's Third Law", "latex": "\\frac{T^2}{r^3} = K \\quad (\\text{constant})" },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power", "body": "If the area ESF in Figure 1.4 equals area ASB, what will you infer about the length EF?" },
+
+    { "type": "heading", "level": 2, "text": "🔭 Scientist Profile — Johannes Kepler" },
+    { "type": "scientist", "name": "Johannes Kepler", "years": "1571–1630", "emoji": "🌌", "body": "German astronomer and mathematician. He started as a helper to the famous astronomer Tycho Brahe in Prague in 1600, and after Brahe's death became Royal mathematician. He used Brahe's precise planetary observations to discover the three laws of planetary motion. His work was later used by Newton to formulate the law of universal gravitation." },
+
+    { "type": "heading", "level": 2, "text": "🔭 Scientist Profile — Sir Isaac Newton" },
+    { "type": "scientist", "name": "Sir Isaac Newton", "years": "1642–1727", "emoji": "🍎", "body": "One of the greatest scientists of modern times, born in England. He formulated the laws of motion, equations of motion, and the theory of gravity in his book *Principia*. He mathematically derived Kepler's laws using his theory of gravity. He also invented **calculus**, did groundbreaking work in light, heat, and sound, and constructed the first reflecting telescope." },
+
+    { "type": "heading", "level": 2, "text": "🌌 Newton's Universal Law of Gravitation" },
+    { "type": "callout", "variant": "important", "title": "Newton's Universal Law of Gravitation", "body": "**Every object in the Universe attracts every other object with a definite force. This force is directly proportional to the product of the masses of the two objects and inversely proportional to the square of the distance between them.**" },
+    { "type": "formula", "label": "Newton's Law of Gravitation", "latex": "F = G\\,\\frac{m_1\\,m_2}{d^2}" },
+    { "type": "paragraph", "text": "If the mass of one object is doubled, the force doubles. If the distance is doubled, the force decreases by a factor of 4. For spherical bodies, the force acts along the line joining their centres, and $d$ is the distance between those centres." },
+    { "type": "callout", "variant": "note", "title": "Centre of Mass", "body": "The centre of mass of an object is the point at which the total mass of the object can be assumed to be concentrated. For a spherical object with uniform density, it is at the geometrical centre." },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power", "body": "Show that in SI units, the unit of $G$ is N m² kg⁻²." },
+    { "type": "callout", "variant": "important", "title": "Value of G (Cavendish)", "body": "First experimentally measured by Henry Cavendish:\n$$G = 6.673 \\times 10^{-11}\\,\\text{N m}^2\\,\\text{kg}^{-2}$$" },
+
+    { "type": "heading", "level": 2, "text": "🔬 Centripetal Force and the Inverse Square Law" },
+    { "type": "paragraph", "text": "For a planet of mass $m$ revolving in a circular orbit of radius $r$ with speed $v$, the centripetal force is $F = mv^2/r$. The orbital speed in terms of period $T$ is $v = 2\\pi r/T$. Substituting and applying Kepler's Third Law ($T^2 = Kr^3$) gives the inverse square relationship." },
+    { "type": "formula", "label": "Centripetal Force (orbital)", "latex": "F = \\frac{m\\,v^2}{r} = \\frac{4\\pi^2\\,m\\,r}{T^2}" },
+    { "type": "formula", "label": "Inverse Square Law (from Kepler's 3rd Law)", "latex": "F = \\frac{4\\pi^2\\,m}{K\\,r^2} \\propto \\frac{1}{r^2}" },
+    { "type": "callout", "variant": "important", "title": "Inverse Square Law", "body": "Newton concluded that the centripetal force (gravity) acting on a planet is **inversely proportional to the square of the distance** between the planet and the Sun. This is the **inverse square law of gravitation**." },
+    { "type": "paragraph", "text": "The gravitational force is the weakest force in nature, but it controls the universe because of the enormous masses of planets, stars, and galaxies." },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power", "body": "Is there a gravitational force between two objects on a table, or between you and your friend sitting next to you? If yes, why don't they move toward each other?" },
+
+    { "type": "heading", "level": 3, "text": "⚖️ Solved Examples — Newton's Law of Gravitation" },
     {
       "type": "solved_example",
-      "title": "Example 1",
-      "question": "Two objects of mass $m_1 = 5\\,\\text{kg}$ and $m_2 = 10\\,\\text{kg}$ are separated by $r = 2\\,\\text{m}$. Find the gravitational force.",
+      "title": "Example 1 — Force Between Two People",
+      "question": "Mahendra (75 kg) and Virat (80 kg) sit 1 m apart on a bench. Find the gravitational force between them.",
       "given": [
-        { "key": "m₁", "value": "5 kg" },
-        { "key": "m₂", "value": "10 kg" },
-        { "key": "r",  "value": "2 m" },
-        { "key": "G",  "value": "6.674 × 10⁻¹¹ N m² kg⁻²" }
+        { "key": "m₁", "value": "75 kg" },
+        { "key": "m₂", "value": "80 kg" },
+        { "key": "r",  "value": "1 m" },
+        { "key": "G",  "value": "6.67 × 10⁻¹¹ N m² kg⁻²" }
       ],
       "steps": [
-        { "label": "Write formula",    "content": "$F = G\\,m_1\\,m_2 / r^2$" },
-        { "label": "Substitute",       "content": "$F = (6.674 \\times 10^{-11} \\times 5 \\times 10) / 4$" },
-        { "label": "Calculate",        "content": "$F = 8.34 \\times 10^{-10}\\,\\text{N}$" }
+        { "label": "Apply Newton's law", "content": "$F = G\\,m_1 m_2 / r^2 = 6.67 \\times 10^{-11} \\times (75 \\times 80) / 1^2$" },
+        { "label": "Calculate", "content": "$F = 6.67 \\times 10^{-11} \\times 6000 = 4.002 \\times 10^{-7}\\,\\text{N}$" }
       ],
-      "answer": "8.34 × 10⁻¹⁰ N"
+      "answer": "4.002 × 10⁻⁷ N (an extremely small force)"
     },
-    { "type": "heading", "level": 2, "text": "📝 Practice Exercises" },
-    { "type": "exercise", "num": "Q1", "question": "State Newton's universal law of gravitation." },
-    { "type": "exercise", "num": "Q2", "question": "What happens to the gravitational force if the distance between two objects is *doubled*?" },
-    { "type": "callout", "variant": "tip", "title": "Exam Tip", "body": "Always write the unit of G as **N m² kg⁻²** in your answers." },
-    { "type": "figure", "num": "1.1", "caption": "Earth's gravitational field", "prompt": "Diagram showing Earth at centre with concentric dashed circles representing field lines and arrows pointing inward, a satellite in circular orbit at the outermost ring, labelled with r and F" }
+    {
+      "type": "solved_example",
+      "title": "Example 2 — Mahendra's Velocity After 1 s (Frictionless Bench)",
+      "question": "If the bench is frictionless, what velocity does Mahendra (75 kg) acquire in 1 s due to the gravitational force of 4.002 × 10⁻⁷ N?",
+      "given": [
+        { "key": "F", "value": "4.002 × 10⁻⁷ N" },
+        { "key": "m", "value": "75 kg" },
+        { "key": "u", "value": "0 m/s" },
+        { "key": "t", "value": "1 s" }
+      ],
+      "steps": [
+        { "label": "Find acceleration", "content": "$a = F/m = 4.002 \\times 10^{-7} / 75 = 5.34 \\times 10^{-9}\\,\\text{m/s}^2$" },
+        { "label": "Use v = u + at", "content": "$v = 0 + 5.34 \\times 10^{-9} \\times 1 = 5.34 \\times 10^{-9}\\,\\text{m/s}$" }
+      ],
+      "answer": "5.34 × 10⁻⁹ m/s (extremely small; increases over time)"
+    },
+    { "type": "callout", "variant": "info", "title": "Do You Know? — Tides", "body": "High and low tides occur **twice a day** in the sea due to the **gravitational force of the Moon**. Water directly under the Moon gets pulled toward it — causing **high tide**. At 90° from this point, the water level is minimum — **low tide** occurs there." },
+    { "type": "figure", "num": "1.6", "caption": "Diagram showing low tide and high tide positions on Earth relative to the Moon.", "prompt": "Earth viewed from above with Moon to the right; two bulges on Earth (toward and away from Moon) labelled 'high tide'; two depressions at 90° labelled 'low tide'; arrows showing Moon's gravitational pull direction" },
+
+    { "type": "heading", "level": 2, "text": "🌍 Earth's Gravitational Force" },
+    { "type": "paragraph", "text": "The Earth attracts every nearby object toward its centre due to the gravitational force. When a stone is thrown vertically upwards, this constant downward pull reduces its velocity to zero, then pulls it back down. The same gravitational force keeps the Moon in orbit." },
+
+    { "type": "heading", "level": 3, "text": "⚖️ Solved Examples — Earth's Gravity" },
+    {
+      "type": "solved_example",
+      "title": "Example 1 — Gravitational Force of Earth on Mahendra",
+      "question": "Calculate the gravitational force of the Earth on Mahendra (75 kg).",
+      "given": [
+        { "key": "Mₑ", "value": "6 × 10²⁴ kg" },
+        { "key": "R",  "value": "6.4 × 10⁶ m" },
+        { "key": "m",  "value": "75 kg" },
+        { "key": "G",  "value": "6.67 × 10⁻¹¹ N m² kg⁻²" }
+      ],
+      "steps": [
+        { "label": "Apply Newton's law", "content": "$F = G\\,M_E\\,m / R^2 = 6.67 \\times 10^{-11} \\times (6 \\times 10^{24} \\times 75) / (6.4 \\times 10^6)^2$" },
+        { "label": "Calculate", "content": "$F \\approx 733\\,\\text{N}$" }
+      ],
+      "answer": "≈ 733 N (about 1.83 × 10⁹ times larger than the force between Mahendra and Virat)"
+    },
+    {
+      "type": "solved_example",
+      "title": "Example 2 — Mahendra's Velocity After 1 s in Free Fall",
+      "question": "What velocity does Mahendra (75 kg) acquire in 1 s if released from rest and subject to Earth's gravitational force of 733 N?",
+      "given": [
+        { "key": "u", "value": "0" },
+        { "key": "F", "value": "733 N" },
+        { "key": "m", "value": "75 kg" },
+        { "key": "t", "value": "1 s" }
+      ],
+      "steps": [
+        { "label": "Find acceleration", "content": "$a = F/m = 733/75 \\approx 9.77\\,\\text{m/s}^2$" },
+        { "label": "Use v = u + at", "content": "$v = 0 + 9.77 \\times 1 = 9.77\\,\\text{m/s}$" }
+      ],
+      "answer": "≈ 9.77 m/s"
+    },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power!", "body": "According to Newton's law, the apple attracts the Earth with the same force that the Earth attracts the apple. Why does the apple fall toward the Earth, but the Earth does not appear to move toward the apple?" },
+
+    { "type": "heading", "level": 2, "text": "📉 Earth's Gravitational Acceleration (g)" },
+    { "type": "paragraph", "text": "The Earth's gravitational force on objects near it produces an acceleration called **acceleration due to gravity**, denoted $g$. Its direction is vertically downward — toward the centre of the Earth." },
+    { "type": "callout", "variant": "question", "title": "Think About It", "body": "1. What would happen if there were no gravity?\n2. What would happen if the value of G were twice as large?" },
+    { "type": "formula", "label": "Acceleration Due to Gravity on Earth's Surface", "latex": "g = \\frac{GM}{R^2}" },
+    { "type": "callout", "variant": "important", "title": "Key Result", "body": "The acceleration due to gravity $g$ depends only on the **mass $M$ and radius $R$ of the Earth** — not on the properties of the falling object. At a given location, all objects fall with the **same acceleration $g$**." },
+    { "type": "callout", "variant": "question", "title": "Can You Tell?", "body": "What would be the value of $g$ on the surface of the Earth if its mass were twice as large and its radius half of what it is now?" },
+
+    { "type": "heading", "level": 2, "text": "📉 Variation in Value of g" },
+    { "type": "heading", "level": 3, "text": "A. Change Along the Surface of the Earth" },
+    { "type": "paragraph", "text": "The Earth is not perfectly spherical — it bulges at the equator and is flatter at the poles. As a result, $g$ is highest at the poles and lowest at the equator." },
+    { "type": "table", "caption": "g at poles vs equator", "headers": ["Location", "g (m/s²)"], "rows": [["Poles (highest)", "9.832"], ["Equator (lowest)", "9.78"]] },
+    { "type": "heading", "level": 3, "text": "B. Change with Height" },
+    { "type": "paragraph", "text": "As we go above the surface, the distance $r$ from Earth's centre increases and $g$ decreases." },
+    { "type": "table", "caption": "Change of g with height above Earth's surface", "headers": ["Place", "Height (km)", "g (m/s²)"], "rows": [["Earth's surface (average)", "0", "9.8"], ["Mount Everest", "8.8", "9.8"], ["Max height by man-made balloon", "36.6", "9.77"], ["Typical weather satellite", "400", "8.7"], ["Communication satellite", "35700", "0.225"]] },
+    { "type": "heading", "level": 3, "text": "C. Change with Depth" },
+    { "type": "paragraph", "text": "Going inside the Earth, $g$ also decreases. Both $r$ and the effective mass $M$ contributing to gravity decrease, so $g$ drops as we go deeper — reaching **zero at the centre of the Earth**." },
+    { "type": "callout", "variant": "question", "title": "Think About It", "body": "1. Will the direction of the gravitational force change as we go inside the Earth?\n2. What will be the value of $g$ at the centre of the Earth?" },
+    { "type": "callout", "variant": "important", "title": "g on the Moon", "body": "Every planet and satellite has a different mass and radius. On the Moon, $g \\approx g_{\\text{earth}}/6$. Using the same force, you can jump **6 times higher** on the Moon than on Earth." },
+
+    { "type": "heading", "level": 2, "text": "⚖️ Mass and Weight" },
+    { "type": "callout", "variant": "important", "title": "Mass", "body": "**Mass** is the amount of matter present in an object. SI unit: **kg**. Mass is a **scalar** — its value is the same everywhere regardless of location. According to Newton's First Law, mass is the measure of **inertia**: higher mass = higher inertia." },
+    { "type": "callout", "variant": "important", "title": "Weight", "body": "**Weight** of an object is the **force with which the Earth attracts it**: $W = mg$. Weight is a **vector** directed toward the centre of the Earth. SI unit: **Newton (N)**." },
+    { "type": "formula", "label": "Weight", "latex": "W = mg" },
+    { "type": "table", "caption": "Mass vs Weight comparison", "headers": ["Property", "Mass", "Weight"], "rows": [["Definition", "Amount of matter", "Gravitational force on object"], ["SI Unit", "kg", "N (Newton)"], ["Type", "Scalar", "Vector"], ["Direction", "—", "Toward centre of Earth"], ["Varies with location?", "No", "Yes (depends on g)"], ["Value on Moon", "Same as on Earth", "~1/6th of Earth value"]] },
+    { "type": "paragraph", "text": "Since $g$ is not the same everywhere, weight changes from place to place even though mass remains constant. The weight of a 1 kg mass on Earth is $1 \\times 9.8 = 9.8\\,\\text{N}$." },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power!", "body": "1. Will your weight remain constant as you go above the surface of the Earth?\n2. If you are standing on a tall ladder and your distance from the centre of the Earth is $2R$, what will your weight be?" },
+
+    { "type": "heading", "level": 3, "text": "⚖️ Solved Example — Weight on the Moon" },
+    {
+      "type": "solved_example",
+      "title": "Weight on the Moon",
+      "question": "A person weighs 750 N on Earth. Find their weight on the Moon. (Moon's mass = Earth's mass / 81; Moon's radius = Earth's radius / 3.7)",
+      "given": [
+        { "key": "Wₑ (Earth weight)", "value": "750 N" },
+        { "key": "Mₘ", "value": "Mₑ / 81" },
+        { "key": "Rₘ", "value": "Rₑ / 3.7" }
+      ],
+      "steps": [
+        { "label": "Find g on Moon", "content": "$g_m = G M_m / R_m^2 = (G M_E/81) / (R_E/3.7)^2 = g_E \\times (3.7^2 / 81) = g_E \\times (13.69/81) \\approx g_E/6$" },
+        { "label": "Find weight on Moon", "content": "$W_m = m\\,g_m = W_E/6 = 750/6 = 125\\,\\text{N}$" }
+      ],
+      "answer": "125 N (≈ 1/6th of weight on Earth)"
+    },
+    { "type": "callout", "variant": "info", "title": "Do You Know? — Gravitational Waves", "body": "Einstein predicted gravitational waves in **1916** — waves on the fabric of space-time. Exactly 100 years later, scientists detected them using **LIGO** (Laser Interferometric Gravitational Wave Observatory). Indian scientists contributed significantly to this discovery, opening a new window to observe the universe." },
+
+    { "type": "heading", "level": 2, "text": "🍂 Free Fall" },
+    { "type": "callout", "variant": "example", "title": "Try This — Releasing a Stone", "body": "Hold a small stone in your hand. Which forces act on it? Now release it. What do you observe? What forces are acting after you release it?" },
+    { "type": "callout", "variant": "important", "title": "Free Fall", "body": "**Whenever an object moves under the influence of the force of gravity alone, it is said to be in free fall.** The initial velocity is zero and increases due to the acceleration $g$. True free fall is possible only in **vacuum** (air resistance and buoyancy are absent)." },
+    { "type": "formula", "label": "Free Fall — Velocity", "latex": "v = g\\,t" },
+    { "type": "formula", "label": "Free Fall — Distance", "latex": "s = \\frac{1}{2}\\,g\\,t^2" },
+    { "type": "formula", "label": "Free Fall — Velocity–Distance Relation", "latex": "v^2 = 2g\\,s" },
+    { "type": "paragraph", "text": "For an object thrown **upward**, acceleration is taken as $-g$:\n$$v = u - gt, \\quad s = ut - \\frac{1}{2}gt^2, \\quad v^2 = u^2 - 2gs$$" },
+    { "type": "callout", "variant": "note", "title": "Satellites in Free Fall", "body": "The Moon and artificial satellites move only under Earth's gravitational force — they are in free fall. Their **orbital velocity** prevents them from falling to Earth's surface." },
+    { "type": "callout", "variant": "info", "title": "Do You Know? — Galileo's Experiment", "body": "The value of $g$ is the same for all objects at a given place. Thus any two objects dropped from the same height in free fall reach the ground at the same time, regardless of mass. Galileo is said to have demonstrated this (~1590) by dropping two spheres of different masses from the Leaning Tower of Pisa." },
+
+    { "type": "heading", "level": 3, "text": "🍂 Solved Examples — Free Fall" },
+    {
+      "type": "solved_example",
+      "title": "Example 1 — Iron Ball Dropped from 125 m",
+      "question": "An iron ball (mass 3 kg) is dropped from 125 m. Find: (i) time to reach ground, (ii) velocity on reaching ground, (iii) height above ground at half the total time. (g = 10 m/s²)",
+      "given": [
+        { "key": "m", "value": "3 kg" },
+        { "key": "s", "value": "125 m" },
+        { "key": "u", "value": "0" },
+        { "key": "g", "value": "10 m/s²" }
+      ],
+      "steps": [
+        { "label": "(i) Time to reach ground", "content": "$s = \\frac{1}{2}gt^2 \\Rightarrow 125 = 5t^2 \\Rightarrow t^2 = 25 \\Rightarrow t = 5\\,\\text{s}$" },
+        { "label": "(ii) Velocity on reaching ground", "content": "$v = u + gt = 0 + 10 \\times 5 = 50\\,\\text{m/s}$" },
+        { "label": "(iii) Height at half-time (t = 2.5 s)", "content": "$s_{2.5} = \\frac{1}{2}(10)(2.5)^2 = 31.25\\,\\text{m (fallen)}$; height above ground $= 125 - 31.25 = 93.75\\,\\text{m}$" }
+      ],
+      "answer": "(i) t = 5 s; (ii) v = 50 m/s; (iii) height = 93.75 m"
+    },
+    {
+      "type": "solved_example",
+      "title": "Example 2 — Tennis Ball Thrown Upward",
+      "question": "A tennis ball is thrown upward and reaches a maximum height of 4.05 m. Find: (i) initial velocity, (ii) total time to return to the starting point. (g = 10 m/s²)",
+      "given": [
+        { "key": "s (max height)", "value": "4.05 m" },
+        { "key": "v (at top)",     "value": "0 m/s" },
+        { "key": "g",              "value": "10 m/s²" }
+      ],
+      "steps": [
+        { "label": "(i) Initial velocity (upward)", "content": "$v^2 = u^2 - 2gs \\Rightarrow 0 = u^2 - 2(10)(4.05) \\Rightarrow u^2 = 81 \\Rightarrow u = 9\\,\\text{m/s}$" },
+        { "label": "(ii) Time to come down (from rest, s = 4.05 m, g = 10)", "content": "$4.05 = \\frac{1}{2}(10)t^2 \\Rightarrow t^2 = 0.81 \\Rightarrow t = 0.9\\,\\text{s}$; total time $= 0.9 + 0.9 = 1.8\\,\\text{s}$" }
+      ],
+      "answer": "(i) u = 9 m/s; (ii) total time = 1.8 s"
+    },
+    { "type": "callout", "variant": "question", "title": "Use Your Brain Power!", "body": "According to Newton's law, Earth's gravitational force is higher on an object of larger mass. Why doesn't that object fall with higher velocity compared to an object with lower mass?" },
+
+    { "type": "heading", "level": 2, "text": "🌌 Gravitational Potential Energy" },
+    { "type": "paragraph", "text": "Energy stored in an object due to its position is **potential energy**. For large heights, $g$ decreases with distance. Taking PE = 0 at infinity, the gravitational potential energy at height $h$ above Earth's surface is **negative** (it takes energy to escape to infinity):" },
+    { "type": "formula", "label": "Gravitational Potential Energy at Height h", "latex": "PE = -\\frac{G\\,M\\,m}{R + h}" },
+
+    { "type": "heading", "level": 2, "text": "🚀 Escape Velocity" },
+    { "type": "paragraph", "text": "The maximum height a thrown object can reach is $s_{\\max} = u^2 / (2g)$. Above a certain initial velocity, the object can overcome Earth's gravitational pull and never return." },
+    { "type": "callout", "variant": "important", "title": "Escape Velocity", "body": "**Escape velocity** is the minimum initial velocity needed for an object to escape the gravitational pull of the Earth (or any celestial body) and not fall back. Using conservation of energy (KE at surface = PE needed to reach infinity):" },
+    { "type": "formula", "label": "Escape Velocity", "latex": "v_e = \\sqrt{\\frac{2GM}{R}}" },
+    { "type": "paragraph", "text": "Spacecraft sent to the Moon or other planets must have an initial velocity **greater than the escape velocity** to overcome Earth's gravitational attraction." },
+
+    { "type": "heading", "level": 3, "text": "🚀 Solved Example — Escape Velocity on the Moon" },
+    {
+      "type": "solved_example",
+      "title": "Escape Velocity on the Moon",
+      "question": "Calculate the escape velocity on the Moon.",
+      "given": [
+        { "key": "G",      "value": "6.67 × 10⁻¹¹ N m² kg⁻²" },
+        { "key": "Mₘₒₒₙ", "value": "7.34 × 10²² kg" },
+        { "key": "Rₘₒₒₙ", "value": "1.74 × 10⁶ m" }
+      ],
+      "steps": [
+        { "label": "Apply escape velocity formula", "content": "$v_e = \\sqrt{2GM/R} = \\sqrt{2 \\times 6.67 \\times 10^{-11} \\times 7.34 \\times 10^{22} / (1.74 \\times 10^6)}$" },
+        { "label": "Calculate", "content": "$v_e \\approx 2.37\\,\\text{km/s}$" }
+      ],
+      "answer": "≈ 2.37 km/s"
+    },
+
+    { "type": "heading", "level": 2, "text": "🌌 Weightlessness in Space" },
+    { "type": "callout", "variant": "info", "title": "Why Do Astronauts Float in Space?", "body": "A space station's $g$ is only ~11% less than on Earth's surface — height alone is not the reason for floating. **Weightlessness is caused by being in a state of free fall.** The spacecraft moves under gravity alone; since the spacecraft, astronauts, and all objects inside fall together at the same rate, a released object remains stationary relative to the astronaut — appearing **weightless**." },
+
+    { "type": "heading", "level": 2, "text": "📝 Exercise" },
+    { "type": "heading", "level": 3, "text": "1. Match the Connected Items" },
+    { "type": "table", "caption": "Physical quantities, units, and properties", "headers": ["Physical Quantity", "Unit", "Property"], "rows": [["Mass", "kg", "Measure of inertia"], ["Weight", "N", "Depends on height"], ["Acceleration due to gravity", "m/s²", "Zero at the centre of Earth"], ["Gravitational constant (G)", "N m²/kg²", "Same throughout the universe"]] },
+
+    { "type": "heading", "level": 3, "text": "2. Answer the Following Questions" },
+    { "type": "exercise", "num": "Q2a", "question": "What is the difference between mass and weight of an object? Will the mass and weight of an object on the Earth be the same as their values on Mars? Why?" },
+    { "type": "exercise", "num": "Q2b", "question": "What are: (i) free fall, (ii) acceleration due to gravity, (iii) escape velocity, (iv) centripetal force?" },
+    { "type": "exercise", "num": "Q2c", "question": "Write the three laws given by Kepler. How did they help Newton to arrive at the inverse square law of gravity?" },
+    { "type": "exercise", "num": "Q2d", "question": "A stone thrown vertically upwards with initial velocity $u$ reaches a height $h$ before coming down. Show that the time taken to go up is the same as the time taken to come down." },
+    { "type": "exercise", "num": "Q2e", "question": "If the value of $g$ suddenly becomes twice its value, it will become two times more difficult to pull a heavy object along the floor. Why?" },
+    { "type": "exercise", "num": "Q3",  "question": "Explain why the value of $g$ is zero at the centre of the Earth." },
+    { "type": "exercise", "num": "Q4",  "question": "The period of revolution of a planet at distance $R$ from a star is $T$. Prove that if it were at a distance of $2R$, its period of revolution would be $\\sqrt{8}\\,T$." },
+
+    { "type": "heading", "level": 3, "text": "5. Solve the Following Examples" },
+    { "type": "table", "caption": "Numerical problems with answers", "headers": ["#", "Problem", "Answer"], "rows": [
+      ["a", "Object takes 5 s to reach ground from rest on a planet (height 5 m). Find g.", "g = 0.4 m/s²"],
+      ["b", "Radius of planet A is half that of B. Mass of A is Mₐ. Find mass of B so that gB = gA/2.", "MB = 2Mₐ"],
+      ["c", "Object on Earth: mass = 5 kg, weight = 49 N. Find mass and weight on Moon (gₘ = gₑ/6).", "Mass = 5 kg; Weight ≈ 8.17 N"],
+      ["d", "Object thrown up reaches 500 m. Find initial velocity and total time to return. (g = 10 m/s²)", "u = 100 m/s; total time = 20 s"],
+      ["e", "Ball falls off table and reaches ground in 1 s. Find its speed and the table height. (g = 10 m/s²)", "v = 10 m/s; height = 5 m"],
+      ["f", "Earth mass = 6×10²⁴ kg, Moon mass = 7.4×10²² kg, distance = 3.84×10⁵ km. Find gravitational force.", "≈ 2 × 10²⁰ N"],
+      ["g", "Earth mass = 6×10²⁴ kg, Earth–Sun distance = 1.5×10¹¹ m, Force = 3.5×10²² N. Find mass of Sun.", "≈ 1.96 × 10³⁰ kg"]
+    ] },
+
+    { "type": "callout", "variant": "summary", "title": "Quick Reference — Key Formulas", "body": "**Newton's Law:** $F = Gm_1m_2/d^2$\n**G:** $6.673 \\times 10^{-11}\\,\\text{N m}^2\\,\\text{kg}^{-2}$\n**Kepler's 3rd Law:** $T^2/r^3 = K$\n**Gravity on surface:** $g = GM/R^2$\n**Free fall:** $v = gt$; $s = \\frac{1}{2}gt^2$; $v^2 = 2gs$\n**Weight:** $W = mg$\n**Potential energy:** $PE = -GMm/(R+h)$\n**Escape velocity:** $v_e = \\sqrt{2GM/R}$\n**Moon gravity:** $g_{\\text{moon}} \\approx g_{\\text{earth}}/6$" }
   ]
 }

@@ -1,0 +1,192 @@
+{
+  "title": "Space Missions",
+  "num": "10",
+  "subject": "Science",
+  "grade": "10",
+  "emoji": "🚀",
+  "topics": [
+    "Space Missions",
+    "Artificial Satellites",
+    "Classification of Satellites",
+    "Orbits of Artificial Satellites",
+    "Satellite Launch Vehicles",
+    "Space Missions Away from Earth"
+  ],
+  "blocks": [
+    { "type": "callout", "variant": "question", "title": "Can you recall?", "body": "1. What is the difference between space and sky?\n2. What are the different objects in the Solar System?\n3. What is meant by a satellite?\n4. How many natural satellites does the Earth have?" },
+    { "type": "paragraph", "text": "Man has always been curious about unknown places and eager to expand the horizons of his knowledge by exploring the unknown world. He must have had deep curiosity about space and the twinkling stars in the dark sky — and must have dreamed of travelling there." },
+
+    { "type": "heading", "level": 2, "text": "🚀 Space Missions" },
+    { "type": "paragraph", "text": "Substantial developments in space technology in the latter half of the twentieth century resulted in the development of spacecrafts making space voyages possible. Since then, more than a thousand artificial satellites have been placed into orbits around the Earth. Additionally, space missions have been undertaken for close observation of various objects in our solar system." },
+    { "type": "paragraph", "text": "Two categories of space missions:\n1. Placing artificial satellites in orbits around the Earth for research and various applications.\n2. Sending spacecrafts to outer space for close observation and understanding of objects in the solar system (and beyond)." },
+    { "type": "callout", "variant": "info", "title": "Do you know? — Space Pioneers", "body": "Yuri Gagarin (USSR) — first person to go into space; orbited the Earth in 1961.\nNeil Armstrong (USA) — first person to step on the Moon, 1969.\nRakesh Sharma (India) — orbited the Earth in 1984 in a Russian spacecraft.\nKalpana Chawla (Indian origin, NASA) — travelled to space; perished when Columbia exploded on 1st February 2003.\nSunita Williams (Indian origin, NASA) — travelled to International Space Station in space shuttle Discovery in 2006; worked 29 hours outside the station; created a record by staying 192 days in space." },
+
+    { "type": "heading", "level": 2, "text": "🛸 Need and Importance of Space Missions" },
+    { "type": "paragraph", "text": "The world has become a global village due to space missions. Today we can:\n- Contact anyone in the world within seconds\n- Gather information about worldwide events from home\n- Access internet services — every information at our fingertips\n- Get advance alerts about natural calamities\n- Conduct aerial surveillance in warfare via satellite imagery\n- Explore fossil reserves and minerals in the Earth" },
+    { "type": "callout", "variant": "important", "title": "Key Point", "body": "Space technology is an inevitable part of a nation's development." },
+    { "type": "callout", "variant": "question", "title": "Can you tell?", "body": "Where does the signal in your cell phone come from?\nWhere do signals for mobile towers and TV sets originate?\nHow are photographs showing monsoon cloud positions over India obtained?" },
+
+    { "type": "heading", "level": 2, "text": "🛸 Artificial Satellites" },
+    { "type": "callout", "variant": "important", "title": "Definition", "body": "A natural satellite is an astronomical object orbiting a planet. The Moon is the only natural satellite of the Earth. A manmade object revolving around the Earth (or any other planet) in a fixed orbit is called an artificial satellite." },
+    { "type": "paragraph", "text": "- The first artificial satellite 'Sputnik' was sent to space by Soviet Union in 1957.\n- Today more than a thousand satellites orbit the Earth.\n- Satellites work on solar energy — solar photovoltaic panels are attached on both sides like wings.\n- Instruments are installed to receive and transmit signals to and from the Earth." },
+    { "type": "figure", "num": "10.1", "caption": "Communication by artificial satellite", "prompt": "Show an artificial satellite in orbit around the Earth with signal beams (dashed lines/arrows) connecting it to ground stations and mobile devices on Earth's surface, illustrating signal relay between the satellite and multiple ground locations." },
+    { "type": "figure", "num": "10.2", "caption": "Sputnik, the first artificial satellite (1957)", "prompt": "Illustrate Sputnik-1: a small spherical metallic satellite with four long whip-like antennae extending outward, set against a starry space background." },
+    { "type": "callout", "variant": "tip", "title": "Use of ICT", "body": "Prepare a PowerPoint presentation showing India's contribution in space research and present it in class." },
+    { "type": "table", "headers": ["Acronym", "Full Form"], "rows": [
+      ["INSAT", "Indian National Satellite"],
+      ["GSAT", "Geosynchronous Satellite"],
+      ["IRNSS", "Indian Regional Navigation Satellite System"],
+      ["IRS", "Indian Remote Sensing Satellite"],
+      ["GSLV", "Geosynchronous Satellite Launch Vehicle"],
+      ["PSLV", "Polar Satellite Launch Vehicle"]
+    ], "caption": "Key Indian satellite acronyms" },
+
+    { "type": "heading", "level": 3, "text": "Classification of Satellites by Function" },
+    { "type": "table", "headers": ["Type of Satellite", "Function", "Indian Series", "Launcher"], "rows": [
+      ["Weather Satellite", "Study and prediction of weather", "INSAT and GSAT", "GSLV"],
+      ["Communication Satellite", "Establish communication between different locations via specific waves", "INSAT and GSAT", "GSLV"],
+      ["Broadcast Satellite", "Telecasting of television programmes", "INSAT and GSAT", "GSLV"],
+      ["Navigational Satellite", "Fix location of any place on Earth (precise latitude and longitude)", "IRNSS", "PSLV"],
+      ["Military Satellite", "Collect information for security aspects", "—", "—"],
+      ["Earth Observation Satellite", "Study forests, deserts, oceans, polar ice; manage natural resources; guide in natural calamities (floods, earthquakes)", "IRS", "PSLV"]
+    ] },
+
+    { "type": "heading", "level": 2, "text": "🌌 Orbits of Artificial Satellites" },
+    { "type": "paragraph", "text": "All artificial satellites do not revolve in similar orbits. The height, shape (circular/elliptical), and inclination of the orbit depend on the satellite's function. To place a satellite in a specific orbit, a satellite launcher takes it to the required height and then imparts a specific critical velocity (v_c) in a tangential direction." },
+
+    { "type": "heading", "level": 3, "text": "Derivation of Critical Velocity" },
+    { "type": "paragraph", "text": "For a satellite of mass m revolving at height h with speed v_c, the centripetal force = gravitational force between Earth and satellite:" },
+    { "type": "formula", "label": "Centripetal force equals gravitational force", "latex": "\\frac{mv_c^2}{r} = \\frac{GMm}{r^2}" },
+    { "type": "formula", "label": "Simplifying for critical velocity squared", "latex": "v_c^2 = \\frac{GM}{r} = \\frac{GM}{R + h}" },
+    { "type": "formula", "label": "Critical velocity formula", "latex": "\\boxed{v_c = \\sqrt{\\frac{GM}{R+h}}}" },
+    { "type": "paragraph", "text": "where:\n- G = gravitational constant = 6.67 × 10⁻¹¹ N m² kg⁻²\n- M = mass of Earth = 6 × 10²⁴ kg\n- R = radius of Earth = 6.4 × 10⁶ m\n- h = height of satellite above Earth's surface\n- r = R + h = orbital radius from Earth's centre" },
+    { "type": "callout", "variant": "important", "title": "Key Points", "body": "Critical velocity does not depend on the mass of the satellite.\nAs the height of the satellite's orbit increases, the critical velocity decreases." },
+    { "type": "figure", "num": "10.3", "caption": "Orbit of an artificial satellite showing R, h, r, and velocity vector v_c", "prompt": "Draw the Earth as a circle with radius R from the centre to its surface, a satellite orbiting at height h above the surface, the total orbital radius r = R + h drawn from Earth's centre to the satellite, and a tangential velocity vector v_c arrow at the satellite's position." },
+
+    { "type": "heading", "level": 3, "text": "Classification of Orbits by Height" },
+    { "type": "table", "headers": ["Orbit Type", "Height above Earth", "Revolution Time", "Key Satellites"], "rows": [
+      ["High Earth Orbit (HEO)", "≥ 35,780 km", "~24 hours", "Geosynchronous / Geostationary satellites"],
+      ["Medium Earth Orbit (MEO)", "2,000 km – 35,780 km", "2 – 24 hours", "GPS satellites (~20,200 km), polar orbit satellites"],
+      ["Low Earth Orbit (LEO)", "180 km – 2,000 km", "~90 minutes", "Scientific experiments, Hubble telescope, ISS"]
+    ] },
+    { "type": "figure", "num": "10.4", "caption": "Diagram showing LEO, MEO, and HEO orbits around Earth", "prompt": "Show the Earth at the centre with three concentric circular orbits drawn at increasing radii, labelled LEO (innermost), MEO (middle), and HEO (outermost), with representative satellites marked on each orbit." },
+
+    { "type": "heading", "level": 3, "text": "🪐 High Earth Orbits (HEO) — Height > 35,780 km" },
+    { "type": "callout", "variant": "important", "title": "Geosynchronous Satellites", "body": "A satellite at exactly 35,780 km above Earth's surface takes ~24 hours for one revolution — the same time Earth takes to rotate. If orbiting parallel to the equator, the satellite appears stationary with respect to Earth. Such satellites are called geosynchronous (geostationary) satellites." },
+    { "type": "paragraph", "text": "Uses: meteorology, telephone signals, television, radio broadcasting." },
+
+    { "type": "heading", "level": 3, "text": "🪐 Medium Earth Orbits (MEO) — 2,000 km to 35,780 km" },
+    { "type": "paragraph", "text": "- Geostationary satellites orbit above the equator and are not useful for polar region studies.\n- For polar studies, elliptical medium earth orbits passing over polar regions (polar orbits) are used.\n- Global Positioning Satellites (GPS) revolve in circular MEO at ~20,200 km." },
+
+    { "type": "heading", "level": 3, "text": "🪐 Low Earth Orbits (LEO) — 180 km to 2,000 km" },
+    { "type": "paragraph", "text": "- Used for scientific experiments and atmospheric studies.\n- International Space Station (ISS) and Hubble Space Telescope revolve in LEO.\n- Revolution time: ~90 minutes." },
+    { "type": "callout", "variant": "info", "title": "Do you know?", "body": "A group of students from COEP (College of Engineering, Pune) made a small satellite called 'Swayam' (~1 kg) and launched it via ISRO in 2016. It orbits at a height of 515 km. Its main objective was to provide point-to-point messaging services using a special method." },
+
+    { "type": "heading", "level": 2, "text": "🔬 Solved Examples" },
+    { "type": "solved_example", "title": "Solved Example 1 — Critical velocity of a geostationary satellite",
+      "question": "Find the critical velocity of a geostationary satellite.",
+      "given": [
+        { "key": "G", "value": "6.67 × 10⁻¹¹ N m² kg⁻²" },
+        { "key": "M", "value": "6 × 10²⁴ kg (Earth)" },
+        { "key": "R", "value": "6400 km = 6.4 × 10⁶ m" },
+        { "key": "h", "value": "35,780 km" }
+      ],
+      "steps": [
+        { "label": "Step 1: Find orbital radius", "content": "$$r = R + h = 6400 + 35780 = 42180 \\text{ km} = 42180 \\times 10^3 \\text{ m}$$" },
+        { "label": "Step 2: Apply critical velocity formula", "content": "$$v_c = \\sqrt{\\frac{GM}{R+h}} = \\sqrt{\\frac{6.67 \\times 10^{-11} \\times 6 \\times 10^{24}}{42180 \\times 10^3}}$$" },
+        { "label": "Step 3: Simplify", "content": "$$= \\sqrt{\\frac{40.02 \\times 10^{13}}{42180 \\times 10^3}} = \\sqrt{0.0009487909 \\times 10^{10}}$$" }
+      ],
+      "answer": "v_c = 3080.245 m/s ≈ 3.08 km/s"
+    },
+    { "type": "solved_example", "title": "Solved Example 2 — Time for one revolution",
+      "question": "Find the time taken for one revolution of a satellite at height 35,780 km with velocity 3.08 km/s.",
+      "given": [
+        { "key": "Height above Earth", "value": "35,780 km" },
+        { "key": "Velocity of satellite", "value": "3.08 km/s" }
+      ],
+      "steps": [
+        { "label": "Step 1: Distance travelled in one revolution = circumference of orbit", "content": "$$d = 2\\pi r = 2 \\times 3.14 \\times 42180 \\text{ km}$$" },
+        { "label": "Step 2: Time = Distance ÷ Velocity", "content": "$$T = \\frac{2\\pi r}{v} = \\frac{2 \\times 3.14 \\times 42180}{3.08}$$" },
+        { "label": "Step 3: Compute", "content": "$$= 86003.38 \\text{ sec}$$" }
+      ],
+      "answer": "T ≈ 23.89 hrs ≈ 23 hrs 54 min. This confirms that a satellite at 35,780 km takes approximately 24 hours per revolution — matching Earth's rotation period."
+    },
+
+    { "type": "heading", "level": 2, "text": "🚀 Satellite Launch Vehicles" },
+    { "type": "callout", "variant": "important", "title": "Newton's Third Law in Action", "body": "Satellite launch vehicles are used to place satellites in their specific orbits. Their functioning is based on Newton's Third Law of Motion — combustion gases expelled rearward through nozzles produce a forward thrust on the vehicle." },
+    { "type": "paragraph", "text": "- The structure and fuel type of the launch vehicle depend on the satellite's weight and orbit type.\n- Fuel forms a major portion of the total weight of a launch vehicle." },
+
+    { "type": "heading", "level": 3, "text": "Multi-Stage Launch Vehicles" },
+    { "type": "paragraph", "text": "To reduce weight progressively during flight, multi-stage launch vehicles are used:\n- Stage 1 fuel burns → imparts velocity and height → empty fuel tank + engine detach and fall into sea or unpopulated land.\n- Stage 2 fuel ignites → vehicle is now lighter → moves with higher speed.\n- The process continues for each stage." },
+    { "type": "figure", "num": "10.5", "caption": "Structure of PSLV (Polar Satellite Launch Vehicle) by ISRO", "prompt": "Draw a vertical cross-section of the PSLV rocket from top to bottom: satellite bay at the top, 4th stage (liquid fuel), 3rd stage (solid fuel), 2nd stage (liquid fuel), and 1st stage (solid fuel) at the bottom, with solid fuel booster rockets attached around the base of the 1st stage for initial thrust." },
+    { "type": "callout", "variant": "important", "title": "Reusable Space Shuttle", "body": "The USA developed the Space Shuttle which, except for the fuel tank, returns to Earth and can be reused in multiple launches — reducing cost compared to single-use launch vehicles." },
+    { "type": "callout", "variant": "tip", "title": "Always Remember", "body": "A 'rocket' firecracker (Diwali) is also a sort of launcher — fuel ignited via fuse projects it into the sky. Similarly, a balloon released with its end open ejects air forcefully and is pushed in the opposite direction — both explained by Newton's Third Law." },
+
+    { "type": "heading", "level": 2, "text": "🌌 Space Missions Away from Earth" },
+    { "type": "paragraph", "text": "For missions to outer space, spacecrafts must escape Earth's gravitational force. This requires an initial velocity greater than Earth's escape velocity." },
+
+    { "type": "heading", "level": 3, "text": "Escape Velocity Formula" },
+    { "type": "formula", "label": "Escape velocity formula", "latex": "v_{esc} = \\sqrt{\\frac{2GM}{R}}" },
+    { "type": "formula", "label": "Substituting values for Earth", "latex": "= \\sqrt{\\frac{2 \\times 6.67 \\times 10^{-11} \\times 6 \\times 10^{24}}{6.4 \\times 10^6}}" },
+    { "type": "formula", "label": "Result", "latex": "\\boxed{v_{esc} = 11.18 \\times 10^3 \\text{ m/s} = 11.2 \\text{ km/s}}" },
+    { "type": "callout", "variant": "important", "title": "Escape Velocity of Earth", "body": "A spacecraft must have a minimum velocity of 11.2 km/s to escape Earth's gravitational field and travel to outer space." },
+    { "type": "callout", "variant": "info", "title": "Do you know?", "body": "Light takes 1 second to travel from the Moon to the Earth. A spacecraft, travelling much slower, takes longer. The shortest time a spacecraft has taken to reach the Moon so far is 8 hours 36 minutes." },
+
+    { "type": "heading", "level": 2, "text": "🌌 Moon Missions" },
+    { "type": "paragraph", "text": "The Moon is the closest astronomical object to us, so the first deep-space missions were lunar missions." },
+    { "type": "table", "headers": ["Agency", "Mission Details"], "rows": [
+      ["Soviet Union", "Luna series — Luna 2 (1959) was first craft to reach near the Moon; 15 spacecraft till 1975 analysed Moon's chemistry, gravity, density, radiations; last 4 landed and returned rock samples; all unmanned"],
+      ["USA", "Apollo missions 1962–1972; some manned; Neil Armstrong first human on Moon, July 1969"],
+      ["India (ISRO)", "Chandrayaan-1 (2008) — orbited Moon, sent data for ~1 year; first discovery of water on the Moon's surface"]
+    ] },
+    { "type": "callout", "variant": "info", "title": "India's Landmark Achievement", "body": "India was the first country to discover water on the surface of the Moon — through Chandrayaan-1 in 2008." },
+
+    { "type": "heading", "level": 2, "text": "🪐 Mars Missions" },
+    { "type": "paragraph", "text": "Mars is the next nearest astronomical object after the Moon. Mars missions are difficult — almost half of all missions by various nations were unsuccessful." },
+    { "type": "callout", "variant": "info", "title": "Mangalyaan — India's Mars Mission", "body": "ISRO's spacecraft 'Mangalyaan' (Mars Orbiter Mission) was launched in November 2013 and placed into orbit around Mars in September 2014 — built and launched at minimum cost. It obtained very useful information about Mars's surface and atmosphere." },
+
+    { "type": "heading", "level": 2, "text": "🪐 Missions to Other Planets" },
+    { "type": "paragraph", "text": "Many missions have been executed to study other planets:\n- Some spacecrafts orbited the planets\n- Some landed on the planets\n- Some flew past and observed\n- Some collected dust and stone samples from asteroids and returned them to Earth\n\nThese missions help clarify concepts about the origin and evolution of the solar system." },
+
+    { "type": "heading", "level": 2, "text": "🚀 India and Space Technology" },
+    { "type": "paragraph", "text": "India has made remarkable progress in launch vehicle science and technology:\n- Various launch vehicles developed to put satellites of up to 2500 kg into all types of orbits\n- PSLV and GSLV are the two most important launchers" },
+    { "type": "table", "headers": ["Satellite Series", "Field of Use"], "rows": [
+      ["INSAT / GSAT", "Telecommunication, TV broadcasting, meteorology"],
+      ["EDUSAT", "Education (part of INSAT/GSAT series)"],
+      ["IRS", "Monitoring/management of natural resources, disaster management"],
+      ["IRNSS", "Precise location (latitude/longitude) on Earth's surface"]
+    ] },
+    { "type": "paragraph", "text": "Satellite Launch Centres:\n1. Thumba, Thiruvananthapuram\n2. Sriharikota\n3. Chandipur, Odisha" },
+    { "type": "paragraph", "text": "Space Research Organisations:\n1. Vikram Sarabhai Space Centre, Thiruvananthapuram\n2. Satish Dhawan Space Research Centre, Sriharikota\n3. Space Application Centre, Ahmedabad" },
+
+    { "type": "heading", "level": 2, "text": "🔭 Introduction to Scientists" },
+    { "type": "scientist", "name": "Vikram Sarabhai", "years": "1919–1971", "emoji": "🔭", "body": "Vikram Sarabhai is considered the father of the Indian space programme. His efforts led to:\n- Foundation of Physical Research Laboratory (PRL) at Ahmedabad\n- In 1962, the Indian government constituted the Indian National Committee for Space Research under his chairmanship\n- First satellite launch centre established at Thumba in 1963\n- Launch of India's first satellite 'Aryabhatta'\n- Establishment of ISRO (Indian Space Research Organisation)" },
+    { "type": "figure", "num": "10.6", "caption": "Portrait of Vikram Sarabhai", "prompt": "Draw a portrait-style illustration of Vikram Sarabhai, the father of the Indian space programme." },
+
+    { "type": "heading", "level": 2, "text": "🌌 Space Debris and Its Management" },
+    { "type": "paragraph", "text": "In addition to functional satellites, many other objects revolve around the Earth:\n- Non-functional satellites\n- Parts of launchers detached during launching\n- Debris from satellite collisions" },
+    { "type": "callout", "variant": "important", "title": "Space Debris Estimate", "body": "According to a 2016 estimation, there are about 2 crore pieces of length more than 1 cm revolving around the Earth — collectively called space debris." },
+    { "type": "paragraph", "text": "This debris can collide with and damage functional satellites or spacecrafts. It is increasing day by day and may soon make launching new spacecrafts very difficult. Studies and experiments are underway to find solutions for space debris management." },
+    { "type": "paragraph", "text": "Further Reading:\n- Space and Science — Dr. J. V. Narlikar\n- Story of ISRO — Dr. V. R. Gowarikar" },
+
+    { "type": "heading", "level": 2, "text": "📝 Exercise" },
+    { "type": "exercise", "num": "Q1a", "question": "If the height of the orbit of a satellite from the Earth's surface is increased, the tangential velocity of the satellite will ____________. Explain with reasoning." },
+    { "type": "exercise", "num": "Q1b", "question": "The initial velocity (during launching) of Mangalyaan must be greater than ____________ of the Earth. Explain with reasoning." },
+    { "type": "exercise", "num": "Q2a", "question": "State with reasons whether true or false: If a spacecraft has to be sent away from the influence of Earth's gravitational field, its velocity must be less than the escape velocity." },
+    { "type": "exercise", "num": "Q2b", "question": "State with reasons whether true or false: The escape velocity on the Moon is less than that on the Earth." },
+    { "type": "exercise", "num": "Q2d", "question": "State with reasons whether true or false: A satellite needs a specific velocity to revolve in a specific orbit." },
+    { "type": "exercise", "num": "Q2e", "question": "State with reasons whether true or false: If the height of the orbit of a satellite increases, its velocity must also increase." },
+    { "type": "exercise", "num": "Q3a", "question": "What is meant by an artificial satellite? How are satellites classified based on their functions?" },
+    { "type": "exercise", "num": "Q3b", "question": "What is meant by the orbit of a satellite? On what basis and how are orbits of artificial satellites classified?" },
+    { "type": "exercise", "num": "Q3c", "question": "Why are geostationary satellites not useful for studies of polar regions?" },
+    { "type": "exercise", "num": "Q3d", "question": "What is meant by satellite launch vehicles? Explain a satellite launch vehicle developed by ISRO with a schematic diagram." },
+    { "type": "exercise", "num": "Q3e", "question": "Why is it beneficial to use satellite launch vehicles made of more than one stage?" },
+    { "type": "exercise", "num": "Q4", "question": "Complete the following table of satellite types vs. functions: Weather study/prediction, Earth observation, IRNSS." },
+    { "type": "exercise", "num": "Q5a", "question": "If mass of a planet is eight times the mass of Earth and its radius is twice the radius of Earth, what will be the escape velocity for that planet? (Ans: 22.4 km/s)" },
+    { "type": "exercise", "num": "Q5b", "question": "How much time would a satellite in an orbit at 35,780 km above Earth's surface take to complete one revolution, if the mass of the Earth were four times its original mass? (Ans: ~12 hrs)" },
+    { "type": "exercise", "num": "Q5c", "question": "If the height of a satellite completing one revolution around the Earth in T seconds is h₁ metres, what would be the height of a satellite taking $$\\frac{T}{2\\sqrt{2}}$$ seconds for one revolution? (Ans: R + 2h₁, approximately, where R is Earth's radius)" },
+    { "type": "exercise", "num": "Project", "question": "1. Collect information about the space missions undertaken by Sunita Williams.\n2. Assume you are interviewing Sunita Williams. Prepare a questionnaire and also the answers." },
+
+    { "type": "callout", "variant": "summary", "title": "Quick Reference — Key Facts & Formulas", "body": "First artificial satellite: Sputnik (Soviet Union, 1957)\nFirst human in space: Yuri Gagarin (USSR, 1961)\nFirst human on Moon: Neil Armstrong (USA, July 1969)\nFirst Indian in space: Rakesh Sharma (1984, Russian spacecraft)\nChandrayaan-1: ISRO, 2008; discovered water on Moon's surface\nMangalyaan: ISRO, launched Nov 2013; Mars orbit Sep 2014\nEscape velocity (Earth): 11.2 km/s\nCritical velocity formula: v_c = sqrt(GM / (R+h))\nEscape velocity formula: v_esc = sqrt(2GM / R)\nG (gravitational constant): 6.67 × 10⁻¹¹ N m² kg⁻²\nMass of Earth (M): 6 × 10²⁴ kg\nRadius of Earth (R): 6.4 × 10⁶ m = 6400 km\nLEO height: 180 km – 2000 km; ~90 min per revolution\nMEO height: 2000 km – 35,780 km; 2–24 hrs per revolution\nHEO / Geostationary height: ≥ 35,780 km; ~24 hrs per revolution\nGeostationary satellite speed (at 35,780 km): ~3.08 km/s\nGPS satellite orbit height: ~20,200 km\nSpace debris (2016 estimate): ~2 crore pieces > 1 cm orbiting Earth\nPSLV: Polar Satellite Launch Vehicle (ISRO)\nGSLV: Geosynchronous Satellite Launch Vehicle (ISRO)\nIndia's first satellite: Aryabhatta\nFather of Indian Space Programme: Vikram Sarabhai" }
+  ]
+}

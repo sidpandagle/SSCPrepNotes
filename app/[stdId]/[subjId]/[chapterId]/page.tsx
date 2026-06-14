@@ -18,7 +18,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps) {
   const ch = getChapter(params.stdId, params.subjId, params.chapterId);
-  return { title: ch ? `${ch.title} — SSCPrepNotes` : 'SSCPrepNotes' };
+  return { title: ch ? `${ch.title} — PrepNotes` : 'PrepNotes' };
 }
 
 export default async function ChapterPage({ params }: PageProps) {

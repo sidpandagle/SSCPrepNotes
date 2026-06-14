@@ -23,14 +23,14 @@ export type Standard = {
 const SCI_CHAPTERS: Chapter[] = [
   { id: 'ch01', num: '01', title: 'Gravitation',                         subject: 'Physics',   stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch01.json' },
   { id: 'ch02', num: '02', title: 'Periodic Classification of Elements', subject: 'Chemistry', stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch02.json' },
-  { id: 'ch03', num: '03', title: 'Chemical Reactions and Equations',    subject: 'Chemistry', stdId: 'std10', subjId: 'sci' },
-  { id: 'ch04', num: '04', title: 'Effects of Electric Current',         subject: 'Physics',   stdId: 'std10', subjId: 'sci' },
-  { id: 'ch05', num: '05', title: 'Heat',                                subject: 'Physics',   stdId: 'std10', subjId: 'sci' },
-  { id: 'ch06', num: '06', title: 'Refraction of Light',                 subject: 'Physics',   stdId: 'std10', subjId: 'sci' },
-  { id: 'ch07', num: '07', title: 'Lenses',                              subject: 'Physics',   stdId: 'std10', subjId: 'sci' },
-  { id: 'ch08', num: '08', title: 'Metallurgy',                          subject: 'Chemistry', stdId: 'std10', subjId: 'sci' },
-  { id: 'ch09', num: '09', title: 'Carbon Compounds',                    subject: 'Chemistry', stdId: 'std10', subjId: 'sci' },
-  { id: 'ch10', num: '10', title: 'Space Missions',                      subject: 'Science',   stdId: 'std10', subjId: 'sci' },
+  { id: 'ch03', num: '03', title: 'Chemical Reactions and Equations',    subject: 'Chemistry', stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch03.json' },
+  { id: 'ch04', num: '04', title: 'Effects of Electric Current',         subject: 'Physics',   stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch04.json' },
+  { id: 'ch05', num: '05', title: 'Heat',                                subject: 'Physics',   stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch05.json' },
+  { id: 'ch06', num: '06', title: 'Refraction of Light',                 subject: 'Physics',   stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch06.json' },
+  { id: 'ch07', num: '07', title: 'Lenses',                              subject: 'Physics',   stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch07.json' },
+  { id: 'ch08', num: '08', title: 'Metallurgy',                          subject: 'Chemistry', stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch08.json' },
+  { id: 'ch09', num: '09', title: 'Carbon Compounds',                    subject: 'Chemistry', stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch09.json' },
+  { id: 'ch10', num: '10', title: 'Space Missions',                      subject: 'Science',   stdId: 'std10', subjId: 'sci', contentFile: 'std10/sci/ch10.json' },
 ];
 
 const STD10_MATH_CHAPTERS: Chapter[] = [
